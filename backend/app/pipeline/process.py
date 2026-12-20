@@ -374,7 +374,8 @@ def _analyze_file(item_id: int, video_id: int, src: Path, meta: dict):
             return _shift(a, start, length or usable)
 
         with ThreadPoolExecutor(max_workers=settings.parallel_parts) as parts_pool:
-            parts = list(parts_pool.map(lambda x: contextvars.copy_context().run(part, *x), enumerate(starts)))
+            futures = [_submit(parts_pool, part, i, start) for i, start in enumerate(starts)]
+            parts = [future.result() for future in futures]
         with _timer(item_id, "merge"):
             analysis = _merge(parts)
         filed = analysis.pop("assign", None)  # per-user: never stored with the shared analysis

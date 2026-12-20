@@ -1,6 +1,7 @@
-"""HTTP API for the app.  Run:  uvicorn app.main:app --host 0.0.0.0 --port 8000"""
+"""HTTP API for the app.  Run:  uvicorn app.main:app --host 127.0.0.1 --port 8000"""
 import json
 import logging
+import re
 import shutil
 from contextlib import asynccontextmanager
 
@@ -11,6 +12,7 @@ from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel, Field, ValidationError, field_validator
 
 from . import community, comparison, importer, intent, journeys, library, maps, photo_ask, planner, recipes, travel, voice, worker
+from . import model_routes
 from .ai import tasks
 from .config import settings
 from .db import init_db, now, tx
@@ -29,20 +31,24 @@ async def lifespan(_app: FastAPI):
     yield
 
 
-app = FastAPI(title="Video Saver AI", lifespan=lifespan)
-app.add_middleware(CORSMiddleware, allow_origins=["*"], allow_methods=["*"], allow_headers=["*"])
+app = FastAPI(title="Saveful", lifespan=lifespan)
+app.add_middleware(CORSMiddleware, allow_origin_regex=model_routes.LOCAL_ORIGIN, allow_methods=["*"], allow_headers=["*"])
 app.mount("/media", StaticFiles(directory=settings.media_dir), name="media")
 
 
 @app.middleware("http")
 async def which_user(request: Request, call_next):
     """Every request acts for the device's user (X-User-Id). No header -> the old single demo user."""
+    origin = request.headers.get("origin")
+    if request.url.path.startswith("/api/") and origin and not re.fullmatch(model_routes.LOCAL_ORIGIN, origin):
+        return JSONResponse({"detail": "Use the local Saveful web app."}, status_code=403)
     uid = community.valid_user_id(request.headers.get("x-user-id")) or "demo"
     token = library.set_user(uid)
     try:
         if request.url.path.startswith("/api/"):
             community.ensure_user(uid)
-        return await call_next(request)
+        with settings.models.use():
+            return await call_next(request)
     finally:
         library.reset_user(token)
 
@@ -69,6 +75,7 @@ def check_key(x_app_key: str | None = Header(default=None)) -> None:
 
 
 api = Depends(check_key)
+app.include_router(model_routes.router, dependencies=[api, Depends(model_routes.local_only)])
 app.include_router(maps.router, dependencies=[api])
 app.include_router(journeys.router, dependencies=[api])
 

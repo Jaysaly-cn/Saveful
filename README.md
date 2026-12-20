@@ -59,12 +59,18 @@ Open the local URL printed by Expo. Check [backend health](http://127.0.0.1:8000
 
 ### Try it in two minutes
 
-1. Go to **Settings → Account**. Enter `demo` and tap **Sign in**. You can skip this if you skipped `python -m scripts.demo`.
+1. Open **Settings → Account** and expand the profile. Enter `demo` in **Library** and tap **Sign in**. You can skip this if you skipped `python -m scripts.demo`.
 2. Open **Two drinks for a summer picnic**. Check off tea and ice, switch to mint lemonade and tap **Shop**. Look for shared ingredients.
 3. Open **Which travel camera fits a day bag? → Compare**. The picker suggests three distinct cameras. Compare their saved prices and weights.
 4. Open the map icon in **Library** to explore the bundled West Lake walk. For a separate walkthrough, open **Save → Try an example**.
 
-The demo command inserts fictional metadata once. It contains no playable originals. Mock mode uses fixtures, so it cannot evaluate real AI quality. For real inference, configure your own compatible endpoint using [the model guide](docs/models.md). Network access may still occur for links, remote covers and map services.
+The demo command inserts fictional metadata once. It contains no playable originals. Mock mode uses fixtures, so it cannot evaluate real AI quality. Network access may still occur for links, remote covers and map services.
+
+### Analyze your own videos
+
+Open **Settings → AI models → My models** on the backend computer. Enter the API base URL, key and model IDs, then use **Test models** and **Save settings**. Video analysis can use its own service and key. No code edits or restart are needed. [See the setup screens and data handling details](docs/models.md).
+
+Model settings apply to every library on this server. Keys entered in the UI are stored in a local **plain text** file. Only use a trusted computer.
 
 ## Running and extending Saveful
 

@@ -32,6 +32,7 @@ function Root() {
         <Stack.Screen name="studio" options={{ headerShown: false }} />
         <Stack.Screen name="item/[id]" options={{ title: '', headerBackTitle: 'Library' }} />
         <Stack.Screen name="community/[id]" options={{ title: '', headerBackTitle: 'Community' }} />
+        <Stack.Screen name="models" options={{ title: 'AI models', headerBackTitle: 'Settings' }} />
         <Stack.Screen name="offline-map" options={{ title: 'Offline maps', headerBackTitle: 'Back' }} />
         <Stack.Screen name="import" options={{ title: 'Import saved videos', headerBackTitle: 'Back' }} />
       </Stack>

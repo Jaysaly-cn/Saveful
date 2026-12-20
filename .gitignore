@@ -2,6 +2,8 @@
 .env
 .env.*
 *.env
+saveful-models.local.json
+.saveful-models-*
 !.env.example
 *.pem
 *.key

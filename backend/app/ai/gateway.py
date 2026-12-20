@@ -1,28 +1,45 @@
 """Server-side adapter for a user-configured Chat Completions endpoint."""
 import base64
-import os
+import subprocess
+from contextlib import contextmanager
 import tempfile
 from pathlib import Path
 
-from openai import OpenAI
+from openai import OpenAI, APIStatusError, DefaultHttpxClient
 
 from ..config import settings
 from ..pipeline import media
 
 
-def _client() -> OpenAI:
-    if not settings.gateway_base_url or not settings.llm_token:
-        raise RuntimeError("Set GATEWAY_BASE_URL and LLM_TOKEN or enable MOCK_AI.")
-    return OpenAI(base_url=settings.gateway_base_url, api_key=settings.llm_token,
-                  timeout=180.0, max_retries=1)
+def _client(video: bool = False) -> OpenAI:
+    separate = video and settings.video_base_url
+    url = settings.video_base_url if separate else settings.gateway_base_url
+    key = settings.video_token if separate else settings.llm_token
+    if not url or not key:
+        raise RuntimeError("Add a service URL and API key in Settings → AI models.")
+    return OpenAI(base_url=url, api_key=key, timeout=180.0, max_retries=1,
+                  http_client=DefaultHttpxClient(follow_redirects=False))
 
 
-def _complete(messages: list[dict], model: str, limit: int, timeout: float) -> str:
+@contextmanager
+def _service(video: bool = False):
+    # Provider errors sometimes echo request headers. Never record their response on a card.
+    try:
+        with _client(video) as client:
+            yield client
+    except APIStatusError as exc:
+        raise RuntimeError(f"Model service returned HTTP {exc.status_code}. Check the key, URL and model name.") from None
+    except Exception:
+        raise RuntimeError("Cannot reach the model or read its response. Check Settings → AI models.") from None
+
+
+def _complete(messages: list[dict], model: str, limit: int, timeout: float, *, video=False) -> str:
     if not model:
-        raise RuntimeError("Configure a model for this operation in backend/.env.")
-    response = _client().chat.completions.create(
-        model=model, messages=messages, max_tokens=limit, timeout=timeout, stream=False)
-    return response.choices[0].message.content or ""
+        raise RuntimeError("Choose a model in Settings → AI models.")
+    with _service(video) as client:
+        response = client.chat.completions.create(
+            model=model, messages=messages, max_tokens=limit, timeout=timeout, stream=False)
+        return response.choices[0].message.content or ""
 
 
 def chat(messages: list[dict], max_tokens: int = 2000, *, timeout: float | None = None) -> str:
@@ -51,7 +68,7 @@ def _frames(video: Path) -> list[dict]:
     return parts
 
 
-def analyze_video(video_path: Path, prompt: str) -> str:
+def analyze_video(video_path: Path, prompt: str, *, limit=6000, timeout=300) -> str:
     if settings.video_input == "frames":
         prompt += ("\nOnly sampled images follow. Use the supplied clip times. Do not infer speech, "
                    "events between samples or unreadable text. Omit unsupported details.")
@@ -62,14 +79,34 @@ def analyze_video(video_path: Path, prompt: str) -> str:
     else:
         raise ValueError("VIDEO_INPUT must be frames or video_url.")
     content = [{"type": "text", "text": prompt}, *parts]
-    return _complete([{"role": "user", "content": content}], settings.video_model, 6000, 300)
+    return _complete([{"role": "user", "content": content}],
+                     settings.video_model or settings.chat_model, limit, timeout, video=True)
 
 
 def transcribe(audio_path: Path, language: str | None = None) -> str:
     if not settings.transcribe_model:
-        raise RuntimeError("Set TRANSCRIBE_MODEL to enable speech recognition.")
-    lang = language or os.environ.get("TRANSCRIBE_LANGUAGE", "").strip()
-    with audio_path.open("rb") as stream:
-        result = _client().audio.transcriptions.create(
+        raise RuntimeError("Choose a transcription model in Settings → AI models.")
+    lang = language or settings.transcribe_language
+    with audio_path.open("rb") as stream, _service() as client:
+        result = client.audio.transcriptions.create(
             model=settings.transcribe_model, file=stream, **({"language": lang} if lang else {}))
     return result.text
+
+
+def probe() -> None:
+    """Two small inference calls with generated input only."""
+    with tempfile.TemporaryDirectory(dir=settings.tmp_dir) as tmp:
+        clip = Path(tmp) / "test.mp4"
+        subprocess.run([media.FFMPEG, "-v", "error", "-f", "lavfi", "-i",
+                        "color=blue:s=256x256:d=1:r=2", "-c:v", "libx264", str(clip)],
+                       capture_output=True, timeout=10, check=True)
+        try:
+            if not chat([{"role": "user", "content": "Reply with OK."}], 32, timeout=15).strip():
+                raise RuntimeError("Empty response.")
+        except RuntimeError as exc:
+            raise RuntimeError(f"Chat model: {exc}") from None
+        try:
+            if not analyze_video(clip, "Name the color in one word.", limit=32, timeout=20).strip():
+                raise RuntimeError("Empty response.")
+        except RuntimeError as exc:
+            raise RuntimeError(f"Video model: {exc}") from None

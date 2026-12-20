@@ -32,12 +32,17 @@ export default function Save() {
   const link = shareLink(url);
   const pending = useRef(false);
   const [reading, setReading] = useState(false);
+  const [demo, setDemo] = useState<boolean>();
 
   const currentScope = useRef<string | undefined>(undefined);
   const focused = useRef(false);
   useFocusEffect(useCallback(() => {
     let active = true;
     focused.current = true;
+    setDemo(undefined);
+    api.health().then(h => { if (active) setDemo(h.mock_ai); }).catch(() => {
+      if (active) setMsg('Check your backend connection in Settings.');
+    });
     void planScope().then(next => {
       if (!active) return;
       if (currentScope.current && currentScope.current !== next) {
@@ -121,6 +126,16 @@ export default function Save() {
       <ScrollView contentContainerStyle={s.page} automaticallyAdjustKeyboardInsets keyboardShouldPersistTaps="handled">
         <LargeTitle title="Save" subtitle="Keep the details you’ll want to find again." />
 
+        {demo !== undefined && <PressableScale accessibilityLabel="Review AI settings" disabled={busy}
+          onPress={() => router.push('/models')}
+          style={{ flexDirection: 'row', alignItems: 'center', gap: 10, paddingHorizontal: 18, paddingVertical: 9 }}>
+          <Ionicons name={demo ? 'flask-outline' : 'cloud-outline'} color={c.accent} size={19} />
+          <Text style={{ ...font.sub, color: c.sub, flex: 1 }}>{demo
+            ? 'Demo mode uses sample answers. Connect a model to analyze your video.'
+            : 'Live analysis sends prompts and media to your configured services.'}</Text>
+          <Ionicons name="chevron-forward" color={c.sub} size={16} />
+        </PressableScale>}
+
         <View style={s.card}>
           <View style={s.labelRow}>
             <Ionicons name="link-outline" size={20} color={c.accent} />
@@ -180,7 +195,7 @@ export default function Save() {
             {['tiktok', 'instagram', 'youtube', 'bilibili'].map((p) => <PlatformTag key={p} platform={p} />)}
           </View>
           <Text style={s.note}>
-            Travel guides use public place names and cities to prepare maps with Photon, OpenFreeMap and FOSSGIS. Some links only provide a title or caption. Upload a file for full analysis. Saveful keeps selected frames and notes, then removes the video file.
+            When enabled, automatic map lookups send place names and cities to map providers. Some links only provide a title or caption. Upload a file for full analysis. Saveful keeps selected frames and notes, then removes the video file.
           </Text>
         </View>
       </ScrollView>

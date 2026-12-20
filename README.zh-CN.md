@@ -59,12 +59,18 @@ npm run web -- --localhost
 
 ## 第一次体验
 
-1. 在 **Settings → Account** 输入 `demo`，点 **Sign in**。如果想要空库，可以跳过样例命令和这一步。
+1. 在 **Settings → Account** 展开个人资料，在 **Library** 一栏输入 `demo`，点 **Sign in**。如果想要空库，可以跳过样例命令和这一步。
 2. 打开 **Two drinks for a summer picnic**，勾选茶叶和冰块。换到薄荷柠檬水，点 **Shop** 查看合并的待购清单。
 3. 打开 **Which travel camera fits a day bag? → Compare**。三台相机已被分别选中，可以按价格、重量查看差异。
 4. 从 **Library** 的地图入口打开西湖路线。也可以进入 **Save → Try an example** 体验找回片段。
 
-样例仅含虚构的结构化数据，没有原片。模拟模式不能衡量真实模型质量。真实分析需自行配置[兼容模型服务](docs/models.md)。下载链接内容、封面和地图仍可能联网。[Web 地图](app/OFFLINE-MAPS.md)断网重开需要正式导出包和 Service Worker。
+样例仅含虚构的结构化数据，没有原片。模拟模式不能衡量真实模型质量。下载链接内容、封面和地图仍可能联网。[Web 地图](app/OFFLINE-MAPS.md)断网重开需要正式导出包和 Service Worker。
+
+## 用自己的模型分析视频
+
+在运行后端的电脑上打开 **Settings → AI models → My models**，填写服务地址、密钥和模型名称。视频理解可以单独配置服务和密钥。点 **Test models** 测试，确认后点 **Save settings**，无需改代码或重启。[查看图文设置指南](docs/models.md#中文速查)
+
+模型配置对这台后端上的所有资料库生效。界面输入的密钥以**明文**保存在后端电脑的本地文件中，请只在可信设备上使用。
 
 ## 数据和许可
 

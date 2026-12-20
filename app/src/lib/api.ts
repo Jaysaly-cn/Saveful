@@ -199,11 +199,14 @@ export function getSettings() {
 export async function saveSettings(url: string, key: string) {
   const clean = url.trim().replace(/\/+$/, '');
   const current = await getSettings();
+  const candidate = { ...current, url: clean || DEFAULT_URL, key: key.trim() };
+  // Health alone is public. Verify access to the library before changing the active server.
+  await request<Me>('/api/me', { redirect: 'error' }, candidate);
   // Only remember an address the user chose; the default follows the laptop by itself.
   if (clean && clean !== DEFAULT_URL) await AsyncStorage.setItem(KEY_URL, clean);
   else await AsyncStorage.removeItem(KEY_URL);
   await AsyncStorage.setItem(KEY_APP, key.trim());
-  cache = { url: clean || DEFAULT_URL, key: key.trim(), userId: current.userId };
+  cache = candidate;
 }
 
 /** Switch this device to an existing account (e.g. after reinstalling, or to use the same
@@ -229,8 +232,8 @@ export class ApiError extends Error {
   constructor(message: string, public status: number, public data: Record<string, unknown> = {}) { super(message); }
 }
 
-async function request<T>(path: string, init: RequestInit = {}): Promise<T> {
-  const s = await getSettings();
+async function request<T>(path: string, init: RequestInit = {}, target?: Settings): Promise<T> {
+  const s = target || await getSettings();
   const headers: Record<string, string> = { ...(init.headers as Record<string, string>) };
   if (s.key) headers['X-App-Key'] = s.key;
   headers['X-User-Id'] = s.userId;
@@ -245,7 +248,38 @@ async function request<T>(path: string, init: RequestInit = {}): Promise<T> {
   return res.json() as Promise<T>;
 }
 
+export interface ModelOptions {
+  mock_ai: boolean;
+  gateway_base_url: string;
+  chat_model: string;
+  video_model: string;
+  video_base_url: string;
+  video_input: 'frames' | 'video_url';
+  output_language: string;
+  enable_transcribe: boolean;
+  transcribe_model: string;
+  transcribe_language: string;
+  auto_routes: boolean;
+}
+export type ModelState = ModelOptions & { has_key: boolean; has_video_key: boolean };
+export type ModelUpdate = ModelOptions & { llm_token?: string; video_token?: string };
+
+async function localModels<T>(method: 'GET' | 'PUT' | 'POST', data?: ModelUpdate) {
+  const target = await getSettings();
+  const { url } = target;
+  if (!/^https?:\/\/(localhost|127\.0\.0\.1|\[::1\])(:\d+)?$/i.test(url)) {
+    throw new Error('Manage AI models on the backend computer using localhost.');
+  }
+  return request<T>('/local/models' + (method === 'POST' ? '/test' : ''), {
+    method, headers: { 'X-Saveful-Local': '1' }, redirect: 'error',
+    body: data && JSON.stringify(data),
+  }, target);
+}
+
 export const api = {
+  models: () => localModels<ModelState>('GET'),
+  saveModels: (data: ModelUpdate) => localModels<ModelState>('PUT', data),
+  testModels: (data: ModelUpdate) => localModels<{ ok: boolean }>('POST', data),
   journey: (id: number, version: string, retry = false) => request<Journey>(`/api/items/${id}/journey`,
     { method: 'POST', body: JSON.stringify({ version, retry }) }),
   resolveStop: (id: number, version: string, generation: number, stop: string, action: { pin?: Pin; include?: boolean }) =>

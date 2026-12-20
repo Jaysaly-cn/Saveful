@@ -13,7 +13,6 @@ from . import prompts
 from .jsonutil import extract_json, fmt_ts
 
 log = logging.getLogger(__name__)
-LANG = settings.output_language
 
 
 def _gateway():
@@ -89,7 +88,7 @@ def analyze_video(video: Path, meta: dict, instruction: str | None,
         if filing:
             a["assign"] = _mock_classify(a, filing[0])["assign"]
         return a
-    prompt = prompts.video_analysis(meta, instruction, LANG, clip_start, clip_len, filing)
+    prompt = prompts.video_analysis(meta, instruction, settings.output_language, clip_start, clip_len, filing)
     text = _gateway().analyze_video(video, prompt)
     try:
         data = extract_json(text)
@@ -111,19 +110,19 @@ def analyze_caption(meta: dict, instruction: str | None) -> dict:
             p["t"] = None
         a["key_moments"] = []
         return a
-    return normalize_analysis(_chat_json(prompts.caption_analysis(meta, instruction, LANG)))
+    return normalize_analysis(_chat_json(prompts.caption_analysis(meta, instruction, settings.output_language)))
 
 
 def merge_summaries(title: str, summaries: list[str]) -> str:
     if settings.mock_ai or len(summaries) == 1:
         return " ".join(summaries)
-    return str(_chat_json(prompts.merge_summaries(title, summaries, LANG)).get("summary") or " ".join(summaries))
+    return str(_chat_json(prompts.merge_summaries(title, summaries, settings.output_language)).get("summary") or " ".join(summaries))
 
 
 def apply_instruction(analysis: dict, transcript: str, instruction: str) -> str:
     if settings.mock_ai:
         return f"(mock) Answer to \"{instruction}\" based on: {analysis.get('summary', '')}"
-    return str(_chat_json(prompts.apply_instruction(analysis, transcript or "", instruction, LANG))
+    return str(_chat_json(prompts.apply_instruction(analysis, transcript or "", instruction, settings.output_language))
                .get("custom_answer") or "")
 
 
@@ -145,7 +144,7 @@ def choose_frames(analysis: dict, candidates: list[tuple[float, Path]], count: i
         idx = list(range(0, len(candidates), step))[:count]
         return [{"index": i, "caption": f"Moment at {fmt_ts(candidates[i][0])}"} for i in idx]
     images = [(f"Frame {i + 1} at {fmt_ts(ts)}:", path) for i, (ts, path) in enumerate(candidates)]
-    data = _chat_json(prompts.choose_frames(analysis, count, LANG), images=images)
+    data = _chat_json(prompts.choose_frames(analysis, count, settings.output_language), images=images)
     picks = []
     for p in data.get("picks", []):
         if not isinstance(p, dict):
@@ -164,7 +163,7 @@ def choose_frames(analysis: dict, candidates: list[tuple[float, Path]], count: i
 def classify(card: dict, collections: list[dict], corrections: list[dict]) -> dict:
     if settings.mock_ai:
         return _mock_classify(card, collections)
-    return {"assign": _parse_assign(_chat_json(prompts.classify(card, collections, corrections, LANG)))}
+    return {"assign": _parse_assign(_chat_json(prompts.classify(card, collections, corrections, settings.output_language)))}
 
 
 def _parse_assign(data: dict) -> list[dict]:
@@ -236,7 +235,7 @@ def answer(question: str, cards: list[dict], history: list[dict] | None = None) 
             lines.append(text)
         return {"answer": "(mock) " + ("\n".join(lines) or "No saves."), "found": bool(lines),
                 "citations": citations}
-    data = _chat_json(prompts.answer(question, cards, LANG, history), max_tokens=1500)
+    data = _chat_json(prompts.answer(question, cards, settings.output_language, history), max_tokens=1500)
     text = re.sub(r"\*\*(.+?)\*\*", r"\1", str(data.get("answer") or ""))   # stray markdown bold
     text = re.sub(r"\s*\(item[ _]?(?:id)?[: ]*\d+\)", "", text, flags=re.I)  # "(item 6)"
     return {"answer": text.strip(), "found": bool(data.get("found", True)),
@@ -267,7 +266,7 @@ def recap(card: dict) -> dict:
     """{"takeaway": str, "questions": [str]} for a freshly analyzed video (card = compact_card)."""
     if settings.mock_ai:
         return _mock_recap(card)
-    data = _chat_json(prompts.recap(card, LANG), max_tokens=600)
+    data = _chat_json(prompts.recap(card, settings.output_language), max_tokens=600)
     qs = [str(q).strip() for q in (data.get("questions") or []) if str(q).strip()][:4]
     return {"takeaway": str(data.get("takeaway") or card.get("summary") or "").strip(), "questions": qs}
 

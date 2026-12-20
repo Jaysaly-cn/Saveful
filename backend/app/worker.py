@@ -4,6 +4,7 @@ import queue
 import threading
 
 from .db import tx
+from .config import settings
 
 log = logging.getLogger(__name__)
 _q: "queue.Queue[int]" = queue.Queue()
@@ -19,7 +20,8 @@ def _loop() -> None:
     while True:
         item_id = _q.get()
         try:
-            process_item(item_id)
+            with settings.models.use():
+                process_item(item_id)
         except Exception:  # noqa: BLE001
             log.exception("worker crashed on item %s", item_id)
         finally:
@@ -44,7 +46,6 @@ def start() -> None:
 def _sweep_tmp(keep: set[int]) -> None:
     """Remove job folders left behind (crash, locked file). Folders of items that will be
     processed again are kept, since they may hold an uploaded video."""
-    from .config import settings
     from .pipeline.process import remove_dir
 
     for d in settings.tmp_dir.glob("job_*"):
