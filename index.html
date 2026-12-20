@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Saveful · Video demo</title>
+  <style>
+    * { box-sizing: border-box }
+    body { margin: 0; color: #f7f7ff; background: #101322; font: 1rem/1.5 "Segoe UI", "Microsoft YaHei", sans-serif }
+    main { max-width: 1240px; width: 92%; margin: clamp(18px,5vh,56px) auto }
+    header, h1, footer { display: flex; align-items: center; gap: 12px }
+    header { justify-content: space-between; margin-bottom: 24px }
+    h1 { font-size: 1.65rem; margin: 0; letter-spacing: -.04em }
+    a { color: #cac6ff; text-underline-offset: .22em }
+    a:hover { color: white }
+    :focus-visible { outline: 3px solid #ffbd79; outline-offset: 3px }
+    article { display: grid; grid-template-columns: minmax(0,1fr) 285px; gap: 30px; align-items: center }
+    video { width: 100%; display: block; aspect-ratio: 16/9; background: #000; max-height: 78vh }
+    video::cue { background-color: rgba(8,10,24,.88); color: white }
+    nav a { display: flex; align-items: baseline; gap: 18px; padding: 15px 0; text-decoration: none; color: #d8daea }
+    nav a + a { border-top: 1px solid #35394e }
+    time { font-variant-numeric: tabular-nums; color: #abb0c8; font-size: .94rem }
+    strong { font-size: 1.15rem; line-height: 1.35; font-weight: 600 }
+    small { display: block; color: #adb3ca; font-size: .92rem; margin-top: 4px }
+    [aria-current] time, [aria-current] strong { color: #bbb1ff }
+    [aria-current] strong::before { content: "▶ "; font-size: .75em }
+    p, footer { color: #b5bad1; font-size: .95rem }
+    p { max-width: 80ch; margin: 24px 0 14px }
+    footer { flex-wrap: wrap; column-gap: 22px }
+    @media(max-width: 970px) {
+      article { grid-template-columns: 1fr; gap: 10px }
+      nav a { padding: 10px 0 }
+      header, p { margin: 12px 0 }
+      h1 { font-size: 1.4rem }
+      small { margin-top: 0 }
+    }
+  </style>
+</head>
+<body>
+<main>
+  <header>
+    <h1><svg width="22" viewBox="0 0 36 46" aria-hidden="true"><path d="M1 5Q1 0 6 0H30Q35 0 35 5V45L18 33L1 45Z" fill="white"/><path fill="#5746de" d="M13 10L26 18L13 26Z"/></svg>Saveful</h1>
+    <a id="language" href="?lang=zh" lang="zh-CN">简体中文</a>
+  </header>
+  <article>
+    <video controls playsinline muted preload="metadata" src="saveful.mp4" aria-label="Saveful demo">
+      <track kind="subtitles" srclang="en" label="English" src="en.vtt" default>
+    </video>
+    <nav aria-label="Chapters" data-zh="章节">
+      <a href="#flowers" data-start="0"><time>0:00</time><div><strong data-zh="给妈妈买一束花">Tulips for Mom</strong><small data-zh="附近提醒（概念演示）">Nearby reminder (concept)</small></div></a>
+      <a href="#espresso" data-start="19.8"><time>0:20</time><div><strong data-zh="橙咖还差哪一步？">How much espresso?</strong><small data-zh="用截图问收藏里的教程">Ask with a screenshot</small></div></a>
+      <a href="#phones" data-start="38.28"><time>0:38</time><div><strong data-zh="陪爸爸选手机">A phone for Dad</strong><small data-zh="对比测评，回看出处">Compare reviews and check sources</small></div></a>
+      <a href="#latte" data-start="57.64"><time>0:58</time><div><strong data-zh="第一次拉郁金香">My first latte tulip</strong><small data-zh="开启偏好学习，找回旧收藏">Rediscover a saved tutorial</small></div></a>
+    </nav>
+  </article>
+  <p data-zh="花店的锁屏通知和路线为模拟效果。公开版仅在前台模拟附近提醒。其余片段使用早期版本录屏、样例数据和生成的情境画面。">The florist’s lock screen alert and route are simulated. The public preview only simulates reminders while the app is open. Other scenes use earlier builds, sample data and generated imagery.</p>
+  <footer>
+    <a id="repo" href="https://github.com/Jaysaly-cn/Saveful" data-zh="返回 GitHub 仓库">Back to GitHub</a>
+    <a href="saveful.mp4" download data-zh="下载 MP4（12.2 MB）">Download MP4 (12.2 MB)</a>
+    <a href="https://github.com/Jaysaly-cn/Saveful/blob/main/LICENSE" data-zh="许可">License</a>
+  </footer>
+</main>
+<script>
+  const video = document.querySelector('video');
+  const chapters = [...document.querySelectorAll('nav a')];
+  const language = document.querySelector('#language');
+  const zh = new URLSearchParams(location.search).get('lang') === 'zh';
+  if (zh) {
+    document.documentElement.lang = 'zh-CN';
+    document.title = 'Saveful · 路演精选';
+    language.textContent = 'English';
+    language.lang = 'en';
+    document.querySelector('#repo').href += '/blob/main/README.zh-CN.md';
+    video.setAttribute('aria-label', 'Saveful 路演精选');
+    document.querySelectorAll('[data-zh]').forEach(el => {
+      if (el.matches('nav')) el.setAttribute('aria-label', el.dataset.zh);
+      else el.textContent = el.dataset.zh;
+    });
+  }
+  video.textTracks[0].mode = zh ? 'disabled' : 'showing';
+
+  function highlight() {
+    const active = chapters.filter(a => +a.dataset.start <= video.currentTime + .001).pop();
+    for (const link of chapters) {
+      if (link === active) link.setAttribute('aria-current', 'time');
+      else link.removeAttribute('aria-current');
+    }
+    language.href = (zh ? '?lang=en' : '?lang=zh') + active.hash;
+  }
+
+  function start() {
+    const chapter = chapters.find(a => a.hash === location.hash) || chapters[0];
+    video.currentTime = +chapter.dataset.start;
+    highlight();
+    video.play().catch(() => { /* Native controls remain available if autoplay is blocked. */ });
+  }
+  chapters.forEach(link => link.addEventListener('click', event => {
+    if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+    event.preventDefault();
+    history.replaceState(null, '', link.hash);
+    start();
+  }));
+  window.addEventListener('hashchange', start);
+  video.addEventListener('timeupdate', highlight);
+  if (video.readyState) start();
+  else video.addEventListener('loadedmetadata', start, {once: true});
+</script>
+</body>
+</html>
