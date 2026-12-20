@@ -1,0 +1,37 @@
+# Credentials, local settings and signing
+.env
+.env.*
+*.env
+!.env.example
+*.pem
+*.key
+*.p12
+*.jks
+*.p8
+*.mobileprovision
+*.log
+# Runtime data
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+backend/data/
+backend/data_*/
+*.sqlite*
+*.db
+*.db-*
+*.mp4
+*.mov
+*.wav
+# Builds and editor state
+node_modules/
+.expo/
+dist/
+web-build/
+*.tsbuildinfo
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+.claude/
+.codex/

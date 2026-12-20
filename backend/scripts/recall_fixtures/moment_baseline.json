@@ -1,0 +1,286 @@
+{
+  "L01": {
+    "query": "40 feet",
+    "expected": 9,
+    "baseline": [
+      {
+        "title": "NASA Neutral Buoyancy Laboratory Pool Dimensions",
+        "kind": "entry",
+        "time": "00:04",
+        "text": "NBL Pool Dimensions · The massive pool measures 202 feet long, 102 feet wide, and 40 feet deep.",
+        "terms": "40 | feet"
+      },
+      {
+        "title": "NASA Neutral Buoyancy Laboratory Pool Dimensions",
+        "kind": "point",
+        "time": "00:09",
+        "text": "The pool reaches a depth of 40 feet for simulated spacewalk training.",
+        "terms": "40 | feet"
+      },
+      {
+        "title": "NASA Neutral Buoyancy Laboratory Pool Dimensions",
+        "kind": "visual",
+        "time": "00:06",
+        "text": "Graphic line and text marking the pool's 102-foot width across the training tank",
+        "terms": "foot"
+      }
+    ]
+  },
+  "L02": {
+    "query": "40 ft",
+    "expected": 9,
+    "baseline": [
+      {
+        "title": "NASA Neutral Buoyancy Laboratory Pool Dimensions",
+        "kind": "visual",
+        "time": "00:09",
+        "text": "Underwater view of a suited astronaut assisted by scuba divers with 40-foot depth marker",
+        "terms": "40"
+      },
+      {
+        "title": "NASA Neutral Buoyancy Laboratory Pool Dimensions",
+        "kind": "entry",
+        "time": "00:04",
+        "text": "NBL Pool Dimensions · The massive pool measures 202 feet long, 102 feet wide, and 40 feet deep.",
+        "terms": "40"
+      }
+    ]
+  },
+  "L03": {
+    "query": "40 英尺",
+    "expected": 9,
+    "baseline": [
+      {
+        "title": "NASA Neutral Buoyancy Laboratory Pool Dimensions",
+        "kind": "point",
+        "time": "00:09",
+        "text": "The pool reaches a depth of 40 feet for simulated spacewalk training.",
+        "terms": "40 | feet"
+      },
+      {
+        "title": "NASA Neutral Buoyancy Laboratory Pool Dimensions",
+        "kind": "entry",
+        "time": "00:04",
+        "text": "NBL Pool Dimensions · The massive pool measures 202 feet long, 102 feet wide, and 40 feet deep.",
+        "terms": "40 | feet"
+      },
+      {
+        "title": "NASA Neutral Buoyancy Laboratory Pool Dimensions",
+        "kind": "visual",
+        "time": "00:06",
+        "text": "Graphic line and text marking the pool's 102-foot width across the training tank",
+        "terms": "foot"
+      }
+    ]
+  },
+  "L04": {
+    "query": "40英尺",
+    "expected": 9,
+    "baseline": [
+      {
+        "title": "NASA Neutral Buoyancy Laboratory Pool Dimensions",
+        "kind": "point",
+        "time": "00:09",
+        "text": "The pool reaches a depth of 40 feet for simulated spacewalk training.",
+        "terms": "40 | feet"
+      },
+      {
+        "title": "NASA Neutral Buoyancy Laboratory Pool Dimensions",
+        "kind": "entry",
+        "time": "00:04",
+        "text": "NBL Pool Dimensions · The massive pool measures 202 feet long, 102 feet wide, and 40 feet deep.",
+        "terms": "40 | feet"
+      },
+      {
+        "title": "NASA Neutral Buoyancy Laboratory Pool Dimensions",
+        "kind": "visual",
+        "time": "00:06",
+        "text": "Graphic line and text marking the pool's 102-foot width across the training tank",
+        "terms": "foot"
+      }
+    ]
+  },
+  "L05": {
+    "query": "102 feet",
+    "expected": 6,
+    "baseline": [
+      {
+        "title": "NASA Neutral Buoyancy Laboratory Pool Dimensions",
+        "kind": "entry",
+        "time": "00:04",
+        "text": "NBL Pool Dimensions · The massive pool measures 202 feet long, 102 feet wide, and 40 feet deep.",
+        "terms": "102 | feet"
+      },
+      {
+        "title": "NASA Neutral Buoyancy Laboratory Pool Dimensions",
+        "kind": "point",
+        "time": "00:06",
+        "text": "The pool measures 102 feet in width.",
+        "terms": "102 | feet"
+      },
+      {
+        "title": "NASA Neutral Buoyancy Laboratory Pool Dimensions",
+        "kind": "visual",
+        "time": "00:09",
+        "text": "Underwater view of a suited astronaut assisted by scuba divers with 40-foot depth marker",
+        "terms": "foot"
+      }
+    ]
+  },
+  "L06": {
+    "query": "202 feet",
+    "expected": 4,
+    "baseline": [
+      {
+        "title": "NASA Neutral Buoyancy Laboratory Pool Dimensions",
+        "kind": "entry",
+        "time": "00:04",
+        "text": "NBL Pool Dimensions · The massive pool measures 202 feet long, 102 feet wide, and 40 feet deep.",
+        "terms": "202 | feet"
+      },
+      {
+        "title": "NASA Neutral Buoyancy Laboratory Pool Dimensions",
+        "kind": "visual",
+        "time": "00:06",
+        "text": "Graphic line and text marking the pool's 102-foot width across the training tank",
+        "terms": "foot"
+      },
+      {
+        "title": "NASA Neutral Buoyancy Laboratory Pool Dimensions",
+        "kind": "visual",
+        "time": "00:09",
+        "text": "Underwater view of a suited astronaut assisted by scuba divers with 40-foot depth marker",
+        "terms": "foot"
+      }
+    ]
+  },
+  "L07": {
+    "query": "pool depth",
+    "expected": 9,
+    "baseline": [
+      {
+        "title": "NASA Neutral Buoyancy Laboratory Pool Dimensions",
+        "kind": "visual",
+        "time": "00:04",
+        "text": "NBL Pool Dimensions — Graphic overlays showing length, width, and depth lines across the water and underwater training area · Graphic arrow and text marking the pool's 202-foot length across the surface",
+        "terms": "pool | depth"
+      },
+      {
+        "title": "NASA Neutral Buoyancy Laboratory Pool Dimensions",
+        "kind": "point",
+        "time": "00:09",
+        "text": "The pool reaches a depth of 40 feet for simulated spacewalk training.",
+        "terms": "pool | depth"
+      },
+      {
+        "title": "NASA Neutral Buoyancy Laboratory Pool Dimensions",
+        "kind": "video",
+        "time": "无时刻",
+        "text": "A brief visual overview of the Neutral Buoyancy Laboratory at NASA's Johnson Space Center. The video highlights the dimensions of the massive astronaut training pool, showing its length, width, and underwater training depth.",
+        "terms": "pool | depth"
+      }
+    ]
+  },
+  "L08": {
+    "query": "水深",
+    "expected": 9,
+    "baseline": [
+      {
+        "title": "NASA Neutral Buoyancy Laboratory Pool Dimensions",
+        "kind": "visual",
+        "time": "00:04",
+        "text": "NBL Pool Dimensions — Graphic overlays showing length, width, and depth lines across the water and underwater training area · Graphic arrow and text marking the pool's 202-foot length across the surface",
+        "terms": "water | depth"
+      },
+      {
+        "title": "NASA Neutral Buoyancy Laboratory Pool Dimensions",
+        "kind": "visual",
+        "time": "00:09",
+        "text": "Underwater view of a suited astronaut assisted by scuba divers with 40-foot depth marker",
+        "terms": "depth"
+      },
+      {
+        "title": "NASA Neutral Buoyancy Laboratory Pool Dimensions",
+        "kind": "video",
+        "time": "无时刻",
+        "text": "A brief visual overview of the Neutral Buoyancy Laboratory at NASA's Johnson Space Center. The video highlights the dimensions of the massive astronaut training pool, showing its length, width, and underwater training depth.",
+        "terms": "depth"
+      },
+      {
+        "title": "Arctic Sea Ice Breakup North of Greenland",
+        "kind": "visual",
+        "time": "00:05",
+        "text": "Monochrome satellite composite dated Feb. 26, 2018 displaying fractured sea ice and exposed dark ocean water.",
+        "terms": "water"
+      },
+      {
+        "title": "Arctic Sea Ice Breakup North of Greenland",
+        "kind": "point",
+        "time": "00:08",
+        "text": "Satellite data comparing February 26, 2017 and February 26, 2018 reveals sea ice breaking up and exposing open water where ice should be thick and strong.",
+        "terms": "water"
+      },
+      {
+        "title": "Arctic Sea Ice Breakup North of Greenland",
+        "kind": "video",
+        "time": "无时刻",
+        "text": "… north of Greenland. A comparison between February 2017 and February 2018 satellite data illustrates normally thick winter sea ice fracturing and exposing open water.",
+        "terms": "water"
+      }
+    ]
+  },
+  "L09": {
+    "query": "40-foot depth",
+    "expected": 9,
+    "baseline": [
+      {
+        "title": "NASA Neutral Buoyancy Laboratory Pool Dimensions",
+        "kind": "visual",
+        "time": "00:09",
+        "text": "Underwater view of a suited astronaut assisted by scuba divers with 40-foot depth marker",
+        "terms": "40 | foot | depth"
+      },
+      {
+        "title": "NASA Neutral Buoyancy Laboratory Pool Dimensions",
+        "kind": "entry",
+        "time": "00:04",
+        "text": "NBL Pool Dimensions · The massive pool measures 202 feet long, 102 feet wide, and 40 feet deep. · Graphic overlays showing length, width, and depth lines across the water and underwater training area",
+        "terms": "40 | feet | deep"
+      },
+      {
+        "title": "NASA Neutral Buoyancy Laboratory Pool Dimensions",
+        "kind": "visual",
+        "time": "00:06",
+        "text": "Graphic line and text marking the pool's 102-foot width across the training tank",
+        "terms": "foot"
+      }
+    ]
+  },
+  "L10": {
+    "query": "30 feet",
+    "expected": null,
+    "baseline": [
+      {
+        "title": "NASA Neutral Buoyancy Laboratory Pool Dimensions",
+        "kind": "visual",
+        "time": "00:04",
+        "text": "NBL Pool Dimensions — Graphic overlays showing length, width, and depth lines across the water and underwater training area · Graphic arrow and text marking the pool's 202-foot length across the surface",
+        "terms": "foot"
+      },
+      {
+        "title": "NASA Neutral Buoyancy Laboratory Pool Dimensions",
+        "kind": "visual",
+        "time": "00:06",
+        "text": "Graphic line and text marking the pool's 102-foot width across the training tank",
+        "terms": "foot"
+      },
+      {
+        "title": "NASA Neutral Buoyancy Laboratory Pool Dimensions",
+        "kind": "visual",
+        "time": "00:09",
+        "text": "Underwater view of a suited astronaut assisted by scuba divers with 40-foot depth marker",
+        "terms": "foot"
+      }
+    ]
+  }
+}

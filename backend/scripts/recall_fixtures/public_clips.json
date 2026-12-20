@@ -1,0 +1,1357 @@
+{
+  "cards": [
+    {
+      "id": "v04",
+      "analysis": {
+        "title": "Cooking in Culinary Class",
+        "type": "other",
+        "summary": "A woman wearing a teal hijab stirs food in a frying pan over a stove during a cooking session or workshop. This video was likely saved as a personal moment or memory of a culinary training activity.",
+        "entries": [
+          {
+            "kind": "moment",
+            "name": "Stirring food in frying pan",
+            "description": "A woman carefully mixes noodles or a stir-fry dish in a non-stick skillet over an open gas burner in a shared kitchen space.",
+            "fields": {
+              "visual": "Black non-stick skillet with handle over a metal gas burner, woman in a teal hijab and patterned pink outfit holding a spatula"
+            },
+            "t": "00:02",
+            "source": "video"
+          }
+        ],
+        "key_points": [
+          {
+            "t": "00:02",
+            "text": "A woman stirs a noodle or stir-fry dish in a skillet set atop a burner."
+          }
+        ],
+        "entities": [],
+        "type_fields": {},
+        "tags": [
+          "cooking",
+          "kitchen",
+          "culinary",
+          "skillet",
+          "food preparation"
+        ],
+        "key_moments": [
+          {
+            "t": "00:02",
+            "why": "Woman in a teal hijab and pink dress stirring food in a black frying pan on a burner"
+          },
+          {
+            "t": "00:06",
+            "why": "Woman continuing to stir the skillet while people walk by in the background kitchen setting"
+          }
+        ],
+        "spoken_language": null,
+        "analysis_version": 2
+      },
+      "duration": 7.42,
+      "transcript": "",
+      "frames": [
+        {
+          "start_s": 0.742,
+          "caption": ""
+        },
+        {
+          "start_s": 2.0,
+          "caption": "Stirring food in frying pan — Black non-stick skillet with handle over a metal gas burner, woman in a teal hijab and patterned pink outfit holding a spatula · Woman in a teal hijab and pink dress stirring food in a black frying pan on a burner"
+        },
+        {
+          "start_s": 6.0,
+          "caption": "Woman continuing to stir the skillet while people walk by in the background kitchen setting"
+        }
+      ],
+      "source": {
+        "title": "Stirring Fried Rice in a Pan.webm",
+        "page": "https://commons.wikimedia.org/wiki/File:Stirring_Fried_Rice_in_a_Pan.webm",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/02/Stirring_Fried_Rice_in_a_Pan.webm",
+        "license": "CC0 1.0",
+        "offset_s": 0,
+        "sha256": "f54ebb92a90ebe01dc1b74f882d2744a942ad1538f349211a6c7b403361659b8"
+      }
+    },
+    {
+      "id": "v21",
+      "analysis": {
+        "title": "Sunny City Park Beside Street",
+        "type": "other",
+        "summary": "A brief scenic shot overlooking a sunlit city park with lush green trees, a walking path, and a bench. In the background, street traffic including passenger cars and a blue transit bus passes along the adjacent road.",
+        "entries": [
+          {
+            "kind": "moment",
+            "name": "Park View with Road Traffic",
+            "description": "Lush green park setting with pathways, wooden benches, and passing vehicles along the bordering road.",
+            "fields": {
+              "visual": "Green lawn, tall shade trees, paved path, wooden bench, and traffic on the bordering roadway"
+            },
+            "t": "00:00",
+            "source": "video"
+          }
+        ],
+        "key_points": [
+          {
+            "t": "00:00",
+            "text": "Sunlit public park scene bordered by a street with active vehicle traffic."
+          }
+        ],
+        "entities": [],
+        "type_fields": {},
+        "tags": [
+          "park",
+          "nature",
+          "trees",
+          "outdoors",
+          "cityscape"
+        ],
+        "key_moments": [
+          {
+            "t": "00:00",
+            "why": "Sunlit park scene featuring mature trees, a wooden bench, and vehicles visible on the adjacent road."
+          },
+          {
+            "t": "00:04",
+            "why": "Blue bus and passing cars driving along the roadway behind the park greenery."
+          }
+        ],
+        "spoken_language": null,
+        "analysis_version": 2
+      },
+      "duration": 5.67,
+      "transcript": "",
+      "frames": [
+        {
+          "start_s": 0.0,
+          "caption": "Park View with Road Traffic — Green lawn, tall shade trees, paved path, wooden bench, and traffic on the bordering roadway · Sunlit park scene featuring mature trees, a wooden bench, and vehicles visible on the adjacent road."
+        },
+        {
+          "start_s": 1.7009999999999998,
+          "caption": ""
+        },
+        {
+          "start_s": 4.0,
+          "caption": "Blue bus and passing cars driving along the roadway behind the park greenery."
+        }
+      ],
+      "source": {
+        "title": "sample-5s",
+        "page": "https://samplelib.com/sample-mp4.html",
+        "url": "https://samplelib.com/mp4/sample-5s-360p.mp4",
+        "offset_s": 0,
+        "sha256": "9b989f81611c8a70c9ffaf4d143d8b2874795139a9875efd26ffe787e717999a"
+      }
+    },
+    {
+      "id": "v22",
+      "analysis": {
+        "title": "Sunny Park with Passing Buses",
+        "type": "other",
+        "summary": "A brief view of a green city park with sunlight filtering through leafy trees onto a grassy lawn. In the background behind a fence, public transit buses pass along a road.",
+        "entries": [
+          {
+            "kind": "moment",
+            "name": "Park scenery with passing transit",
+            "description": "Sunlit trees and green lawn with white buses driving past along a distant street.",
+            "fields": {
+              "visual": "Large tree trunks in foreground, green lawn and pathway, with white buses visible driving on the road behind a green fence"
+            },
+            "t": "00:02",
+            "source": "video"
+          }
+        ],
+        "key_points": [
+          {
+            "t": "00:02",
+            "text": "Public transit buses travel along a street behind the park fence."
+          }
+        ],
+        "entities": [],
+        "type_fields": {},
+        "tags": [
+          "park",
+          "trees",
+          "nature",
+          "outdoors",
+          "greenery"
+        ],
+        "key_moments": [
+          {
+            "t": "00:02",
+            "why": "White transit bus driving past behind a green fence, framed by large tree trunks and sunny park lawn"
+          }
+        ],
+        "spoken_language": null,
+        "analysis_version": 2
+      },
+      "duration": 10.08,
+      "transcript": "",
+      "frames": [
+        {
+          "start_s": 2.0,
+          "caption": "Park scenery with passing transit — Large tree trunks in foreground, green lawn and pathway, with white buses visible driving on the road behind a green fence · White transit bus driving past behind a green fence, framed by large tree trunks and sunny park lawn"
+        },
+        {
+          "start_s": 3.024,
+          "caption": ""
+        },
+        {
+          "start_s": 5.04,
+          "caption": ""
+        }
+      ],
+      "source": {
+        "title": "sample-10s",
+        "page": "https://samplelib.com/sample-mp4.html",
+        "url": "https://samplelib.com/mp4/sample-10s-360p.mp4",
+        "offset_s": 0,
+        "sha256": "3116bba833245763ab3519d143326cddfb4a9942ddeed41cb41ec12f67b6dcb6"
+      }
+    },
+    {
+      "id": "v23",
+      "analysis": {
+        "title": "Sunlit Park Pathway and Greenery",
+        "type": "other",
+        "summary": "A peaceful view of a paved brick walkway cutting through a green, shaded public park on a sunny day. Vehicles can be seen driving along the perimeter road in the background.",
+        "entries": [
+          {
+            "kind": "moment",
+            "name": "Paved park pathway",
+            "description": "A stone brick walking path running through manicured lawns surrounded by mature trees providing cool shade.",
+            "fields": {
+              "visual": "Straight brick-paved walking trail bordered by green grass and large shady trees with benches in the distance"
+            },
+            "t": "00:01",
+            "source": "video"
+          }
+        ],
+        "key_points": [
+          {
+            "t": "00:01",
+            "text": "A brick-paved footpath runs through a shaded city park with green lawns and tall trees."
+          },
+          {
+            "t": "00:06",
+            "text": "Benches and a fenced roadway with passing vehicles are visible in the background."
+          }
+        ],
+        "entities": [],
+        "type_fields": {},
+        "tags": [
+          "park",
+          "pathway",
+          "nature",
+          "trees",
+          "walkway"
+        ],
+        "key_moments": [
+          {
+            "t": "00:01",
+            "why": "A brick walkway stretches into a quiet park shaded by mature tree foliage and green lawns."
+          },
+          {
+            "t": "00:06",
+            "why": "A white van passes along the fenced perimeter road behind sunlit trees and park benches."
+          },
+          {
+            "t": "00:11",
+            "why": "Sunlight filters through dense leafy branches onto the brick pathway and lawn."
+          }
+        ],
+        "spoken_language": null,
+        "analysis_version": 2
+      },
+      "duration": 12.0,
+      "transcript": "",
+      "frames": [
+        {
+          "start_s": 1.0,
+          "caption": "Paved park pathway — Straight brick-paved walking trail bordered by green grass and large shady trees with benches in the distance · A brick walkway stretches into a quiet park shaded by mature tree foliage and green lawns."
+        },
+        {
+          "start_s": 6.0,
+          "caption": "A white van passes along the fenced perimeter road behind sunlit trees and park benches."
+        },
+        {
+          "start_s": 11.0,
+          "caption": "Sunlight filters through dense leafy branches onto the brick pathway and lawn."
+        }
+      ],
+      "source": {
+        "title": "sample-15s",
+        "page": "https://samplelib.com/sample-mp4.html",
+        "url": "https://samplelib.com/mp4/sample-15s-360p.mp4",
+        "offset_s": 0,
+        "sha256": "a9ec21d888da576ea5e5e89db90fbde955e94a345d268567ca4e2355ca1d24e1"
+      }
+    },
+    {
+      "id": "v24",
+      "analysis": {
+        "title": "Sunny Park View and Street Traffic",
+        "type": "other",
+        "summary": "A peaceful outdoor view from a shaded park lined with tall green trees and paved pathways. Vehicles, including cars, a taxi, and a delivery truck, drive by on the roadway in the background under bright daylight.",
+        "entries": [
+          {
+            "kind": "moment",
+            "name": "Tree-Lined Park and Roadway",
+            "description": "View of a paved park path shaded by mature trees overlooking a roadway with passing traffic.",
+            "fields": {
+              "visual": "Green leafy trees casting long shadows over a paved sidewalk and asphalt pathway, with a multi-lane road in the background"
+            },
+            "t": "00:00",
+            "source": "video"
+          }
+        ],
+        "key_points": [
+          {
+            "t": "00:01",
+            "text": "The shaded walkway runs parallel to a grassy median and street bordered by dense deciduous trees."
+          },
+          {
+            "t": "00:07",
+            "text": "Passenger vehicles and a taxi travel along the adjacent roadway in the background."
+          },
+          {
+            "t": "00:10",
+            "text": "A white cargo truck passes through the road framed by tree trunks."
+          }
+        ],
+        "entities": [],
+        "type_fields": {},
+        "tags": [
+          "park",
+          "nature",
+          "trees",
+          "street",
+          "outdoors"
+        ],
+        "key_moments": [
+          {
+            "t": "00:01",
+            "why": "Sunlight filters through dense leafy green trees over an empty paved park path with a streetlamp on the right."
+          },
+          {
+            "t": "00:07",
+            "why": "Dark and light sedans drive from left to right along the sunlit road across the grassy lawn."
+          },
+          {
+            "t": "00:10",
+            "why": "A white box delivery truck drives along the background road behind tall tree trunks."
+          }
+        ],
+        "spoken_language": null,
+        "analysis_version": 2
+      },
+      "duration": 12.0,
+      "transcript": "",
+      "frames": [
+        {
+          "start_s": 0.0,
+          "caption": "Tree-Lined Park and Roadway — Green leafy trees casting long shadows over a paved sidewalk and asphalt pathway, with a multi-lane road in the background"
+        },
+        {
+          "start_s": 1.0,
+          "caption": "Sunlight filters through dense leafy green trees over an empty paved park path with a streetlamp on the right."
+        },
+        {
+          "start_s": 7.0,
+          "caption": "Dark and light sedans drive from left to right along the sunlit road across the grassy lawn."
+        },
+        {
+          "start_s": 10.0,
+          "caption": "A white box delivery truck drives along the background road behind tall tree trunks."
+        }
+      ],
+      "source": {
+        "title": "sample-20s",
+        "page": "https://samplelib.com/sample-mp4.html",
+        "url": "https://samplelib.com/mp4/sample-20s-360p.mp4",
+        "offset_s": 0,
+        "sha256": "105d84779d16537628b2209d1061cf509dd34c463243e7b51e83b0c4ba8ac07d"
+      }
+    },
+    {
+      "id": "v32",
+      "analysis": {
+        "title": "NASA Neutral Buoyancy Laboratory Pool Dimensions",
+        "type": "knowledge",
+        "summary": "A brief visual overview of the Neutral Buoyancy Laboratory at NASA's Johnson Space Center. The video highlights the dimensions of the massive astronaut training pool, showing its length, width, and underwater training depth.",
+        "entries": [
+          {
+            "kind": "place",
+            "name": "Neutral Buoyancy Laboratory",
+            "description": "Astronaut training facility at NASA's Johnson Space Center featuring a massive pool for spacewalk simulation.",
+            "fields": {
+              "original_name": "Neutral Buoyancy Laboratory",
+              "visual": "Spacious indoor facility with a large indoor training pool and a banner reading 'Welcome to the NBL'"
+            },
+            "t": "00:02",
+            "source": "video"
+          },
+          {
+            "kind": "knowledge",
+            "name": "NBL Pool Dimensions",
+            "description": "The massive pool measures 202 feet long, 102 feet wide, and 40 feet deep.",
+            "fields": {
+              "visual": "Graphic overlays showing length, width, and depth lines across the water and underwater training area"
+            },
+            "t": "00:04",
+            "source": "video"
+          }
+        ],
+        "key_points": [
+          {
+            "t": "00:02",
+            "text": "The Neutral Buoyancy Laboratory is located at NASA's Johnson Space Center."
+          },
+          {
+            "t": "00:04",
+            "text": "The NBL astronaut training pool measures 202 feet in length."
+          },
+          {
+            "t": "00:06",
+            "text": "The pool measures 102 feet in width."
+          },
+          {
+            "t": "00:09",
+            "text": "The pool reaches a depth of 40 feet for simulated spacewalk training."
+          }
+        ],
+        "entities": [
+          {
+            "kind": "place",
+            "name": "Neutral Buoyancy Laboratory",
+            "address": "Johnson Space Center",
+            "city": "Houston",
+            "details": {
+              "original_name": "Neutral Buoyancy Laboratory"
+            },
+            "t": "00:02"
+          }
+        ],
+        "type_fields": {
+          "points": [
+            "Located at NASA's Johnson Space Center",
+            "Pool length: 202 feet",
+            "Pool width: 102 feet",
+            "Pool depth: 40 feet"
+          ]
+        },
+        "tags": [
+          "nasa",
+          "space",
+          "astronaut",
+          "science",
+          "engineering"
+        ],
+        "key_moments": [
+          {
+            "t": "00:02",
+            "why": "Wide overhead view of the Neutral Buoyancy Laboratory pool with lower-third facility graphic overlay"
+          },
+          {
+            "t": "00:04",
+            "why": "Graphic arrow and text marking the pool's 202-foot length across the surface"
+          },
+          {
+            "t": "00:06",
+            "why": "Graphic line and text marking the pool's 102-foot width across the training tank"
+          },
+          {
+            "t": "00:09",
+            "why": "Underwater view of a suited astronaut assisted by scuba divers with 40-foot depth marker"
+          }
+        ],
+        "spoken_language": null,
+        "analysis_version": 2
+      },
+      "duration": 12.0,
+      "transcript": "",
+      "frames": [
+        {
+          "start_s": 2.0,
+          "caption": "Neutral Buoyancy Laboratory — Spacious indoor facility with a large indoor training pool and a banner reading 'Welcome to the NBL' · Wide overhead view of the Neutral Buoyancy Laboratory pool with lower-third facility graphic overlay"
+        },
+        {
+          "start_s": 4.0,
+          "caption": "NBL Pool Dimensions — Graphic overlays showing length, width, and depth lines across the water and underwater training area · Graphic arrow and text marking the pool's 202-foot length across the surface"
+        },
+        {
+          "start_s": 6.0,
+          "caption": "Graphic line and text marking the pool's 102-foot width across the training tank"
+        },
+        {
+          "start_s": 9.0,
+          "caption": "Underwater view of a suited astronaut assisted by scuba divers with 40-foot depth marker"
+        }
+      ],
+      "source": {
+        "title": "Johnson Space Center (JSC) Neutral Buoyancy Laboratory (NBL) Capabilities",
+        "page": "https://images.nasa.gov/details/jsc2021m000794_JSC_NBL",
+        "url": "https://images-assets.nasa.gov/video/jsc2021m000794_JSC_NBL/jsc2021m000794_JSC_NBL~mobile.mp4",
+        "offset_s": 0,
+        "sha256": "be902d85899e2ac1431ad6981110148d17076fd934e272c1a835319fdd987191"
+      }
+    },
+    {
+      "id": "v33",
+      "analysis": {
+        "title": "High-Speed Spacecraft Stage Separation Test at 4000 FPS",
+        "type": "knowledge",
+        "summary": "High-speed camera footage recorded at 4000 fps captures an aerospace pyrotechnic separation test. A spacecraft component with photogrammetry tracking markers explosively separates and is caught by an overhead safety net.",
+        "entries": [
+          {
+            "kind": "moment",
+            "name": "Spacecraft Separation Test",
+            "description": "High-speed footage showing the explosive release and separation of a spacecraft stage/cover into an overhead catch net.",
+            "fields": {
+              "visual": "Black-and-white high-speed footage of a capsule-like test module with checkerboard tracking targets under a suspended mesh net."
+            },
+            "t": "00:01",
+            "source": "video"
+          }
+        ],
+        "key_points": [
+          {
+            "t": "00:01",
+            "text": "The test footage was recorded at 4000 fps and played back at 29.97 fps."
+          },
+          {
+            "t": "00:08",
+            "text": "Pyrotechnic or pneumatic separation initiates, venting bright gas and propelling the upper component upward into the protective net."
+          }
+        ],
+        "entities": [
+          {
+            "kind": "other",
+            "name": "High-Speed Separation Test Rig",
+            "address": "",
+            "city": "",
+            "details": {
+              "frame_rate": "4000 fps"
+            },
+            "t": "00:01"
+          }
+        ],
+        "type_fields": {
+          "points": [
+            "Aerospace separation tests utilize high-speed cameras (4000 fps) and fiducial checkerboard targets to analyze the dynamics and clearance of jettisoned components."
+          ]
+        },
+        "tags": [
+          "aerospace",
+          "engineering",
+          "high speed",
+          "slow motion",
+          "spacecraft",
+          "physics"
+        ],
+        "key_moments": [
+          {
+            "t": "00:02",
+            "why": "Spacecraft test article with checkerboard targets mounted beneath a suspended net, labeled recorded at 4000 fps."
+          },
+          {
+            "t": "00:08",
+            "why": "Separation event begins with bright flash and expanding gas between the separating spacecraft sections."
+          },
+          {
+            "t": "00:11",
+            "why": "Jettisoned upper section forcefully pushes into the suspended overhead net surrounded by smoke and debris."
+          }
+        ],
+        "spoken_language": null,
+        "analysis_version": 2
+      },
+      "duration": 12.0,
+      "transcript": "",
+      "frames": [
+        {
+          "start_s": 1.0,
+          "caption": "Spacecraft Separation Test — Black-and-white high-speed footage of a capsule-like test module with checkerboard tracking targets under a suspended mesh net."
+        },
+        {
+          "start_s": 2.0,
+          "caption": "Spacecraft test article with checkerboard targets mounted beneath a suspended net, labeled recorded at 4000 fps."
+        },
+        {
+          "start_s": 8.0,
+          "caption": "Separation event begins with bright flash and expanding gas between the separating spacecraft sections."
+        },
+        {
+          "start_s": 11.0,
+          "caption": "Jettisoned upper section forcefully pushes into the suspended overhead net surrounded by smoke and debris."
+        }
+      ],
+      "source": {
+        "title": "High Speed of FBC Deployment",
+        "page": "https://images.nasa.gov/details/High%20Speed%20of%20FBC%20Deployment",
+        "url": "https://images-assets.nasa.gov/video/High%20Speed%20of%20FBC%20Deployment/High%20Speed%20of%20FBC%20Deployment~mobile.mp4",
+        "offset_s": 14,
+        "sha256": "4e423136782f96e3e443cfabb66729b25e3616786747c10e0183dec96e17c891"
+      }
+    },
+    {
+      "id": "v35",
+      "analysis": {
+        "title": "NASA Artemis Rocket Assembly Behind the Scenes",
+        "type": "knowledge",
+        "summary": "Behind-the-scenes footage highlights engineers and assembly technicians working on rocket stage hardware for NASA's Artemis lunar exploration program. The clip begins with the official Artemis mission logo animation before showing active work on the factory floor.",
+        "entries": [
+          {
+            "kind": "knowledge",
+            "name": "Artemis Rocket Stage Assembly",
+            "description": "Ground crews, technicians, and engineers assemble and inspect large cylindrical Space Launch System rocket components secured on heavy blue ground-support dollies.",
+            "fields": {
+              "original_name": "Artemis",
+              "visual": "Massive white and cream-colored rocket stage sections mounted horizontally on heavy blue transport frames surrounded by assembly workers"
+            },
+            "t": "00:05",
+            "source": "video"
+          }
+        ],
+        "key_points": [
+          {
+            "t": "00:03",
+            "text": "The footage represents NASA's Artemis program, dedicated to returning missions to the Moon."
+          },
+          {
+            "t": "00:05",
+            "text": "Rocket core stage segments are moved and aligned using specialized blue mobile support fixtures."
+          },
+          {
+            "t": "00:10",
+            "text": "Assembly technicians use orange cherry pickers and scissor lifts to access high points along the rocket structure."
+          }
+        ],
+        "entities": [
+          {
+            "kind": "other",
+            "name": "Artemis Program",
+            "address": "",
+            "city": "",
+            "details": {
+              "agency": "NASA",
+              "focus": "Lunar exploration"
+            },
+            "t": "00:03"
+          }
+        ],
+        "type_fields": {
+          "points": [
+            "NASA Artemis program manufacturing and preparation of lunar rocket hardware",
+            "Facility technicians utilizing heavy transport dollies and aerial work platforms to assemble rocket sections"
+          ]
+        },
+        "tags": [
+          "artemis",
+          "nasa",
+          "space",
+          "rocket",
+          "engineering",
+          "aerospace"
+        ],
+        "key_moments": [
+          {
+            "t": "00:03",
+            "why": "Artemis logo displayed over Earth and Moon with red flight trajectory graphic against starry space background"
+          },
+          {
+            "t": "00:06",
+            "why": "Engineers and technicians standing near massive cylindrical rocket components mounted on blue hydraulic assembly fixtures"
+          },
+          {
+            "t": "00:09",
+            "why": "Assembly crew members and staff conferring on the hangar floor"
+          },
+          {
+            "t": "00:11",
+            "why": "Workers on elevated orange scissor lifts servicing the side of a massive white rocket stage"
+          }
+        ],
+        "spoken_language": null,
+        "analysis_version": 2
+      },
+      "duration": 12.0,
+      "transcript": "",
+      "frames": [
+        {
+          "start_s": 3.0,
+          "caption": "Artemis logo displayed over Earth and Moon with red flight trajectory graphic against starry space background"
+        },
+        {
+          "start_s": 5.0,
+          "caption": "Artemis Rocket Stage Assembly — Massive white and cream-colored rocket stage sections mounted horizontally on heavy blue transport frames surrounded by assembly workers"
+        },
+        {
+          "start_s": 6.0,
+          "caption": "Engineers and technicians standing near massive cylindrical rocket components mounted on blue hydraulic assembly fixtures"
+        },
+        {
+          "start_s": 9.0,
+          "caption": "Assembly crew members and staff conferring on the hangar floor"
+        },
+        {
+          "start_s": 11.0,
+          "caption": "Workers on elevated orange scissor lifts servicing the side of a massive white rocket stage"
+        }
+      ],
+      "source": {
+        "title": "NASA joins last of five sections for Space Launch System Rocket stage",
+        "page": "https://images.nasa.gov/details/MAF_20190917_Artemis%201%20ES%20Join_Music_Artemis%20logo",
+        "url": "https://images-assets.nasa.gov/video/MAF_20190917_Artemis%201%20ES%20Join_Music_Artemis%20logo/MAF_20190917_Artemis%201%20ES%20Join_Music_Artemis%20logo~mobile.mp4",
+        "offset_s": 1,
+        "sha256": "bd4957bd8e859323064416673f55fa3a71ed5a325678761c9e7ea3be8769c1f6"
+      }
+    },
+    {
+      "id": "v36",
+      "analysis": {
+        "title": "This Week at NASA News Highlights",
+        "type": "knowledge",
+        "summary": "A teaser for the 'This Week @NASA' news update covering ongoing space exploration milestones. Featured stories include a spacewalk outside the International Space Station, testing of a critical Orion safety motor, and new findings about asteroid Bennu.",
+        "entries": [
+          {
+            "kind": "knowledge",
+            "name": "Space Station Spacewalk",
+            "description": "Astronauts conducting maintenance outside the International Space Station",
+            "fields": {
+              "visual": "Astronaut in an EVA spacesuit working on the exterior truss of the space station against dark space"
+            },
+            "t": "00:01",
+            "source": "video"
+          },
+          {
+            "kind": "knowledge",
+            "name": "Orion Safety Motor Test",
+            "description": "Ground firing test of a motor designed for the launch abort system critical to Orion crew safety",
+            "fields": {
+              "visual": "Rocket motor firing horizontal flame jets on a desert test stand"
+            },
+            "t": "00:04",
+            "source": "video"
+          },
+          {
+            "kind": "knowledge",
+            "name": "Asteroid Bennu Findings",
+            "description": "Scientific discoveries and close-up imagery regarding the rugged surface of asteroid Bennu",
+            "fields": {
+              "visual": "High-contrast close-up view of dark, rocky, cratered asteroid terrain"
+            },
+            "t": "00:07",
+            "source": "video"
+          },
+          {
+            "kind": "media",
+            "name": "This Week @NASA (TW@N)",
+            "description": "NASA's weekly video series highlighting agency missions, research, and milestones",
+            "fields": {
+              "visual": "Graphic title card showing TW@N text against a split red and blue background"
+            },
+            "t": "00:11",
+            "source": "video"
+          }
+        ],
+        "key_points": [
+          {
+            "t": "00:01",
+            "text": "NASA astronauts performed a spacewalk outside the International Space Station"
+          },
+          {
+            "t": "00:04",
+            "text": "Engineers conducted a ground test of a motor critical to crew safety for the Orion spacecraft"
+          },
+          {
+            "t": "00:07",
+            "text": "New and surprising scientific findings were revealed regarding asteroid Bennu"
+          }
+        ],
+        "entities": [
+          {
+            "kind": "place",
+            "name": "International Space Station",
+            "address": "",
+            "city": "",
+            "details": {
+              "type": "space station"
+            },
+            "t": "00:01"
+          },
+          {
+            "kind": "product",
+            "name": "Orion Spacecraft",
+            "address": "",
+            "city": "",
+            "details": {
+              "type": "crew spacecraft"
+            },
+            "t": "00:04"
+          },
+          {
+            "kind": "place",
+            "name": "101955 Bennu",
+            "address": "",
+            "city": "",
+            "details": {
+              "type": "asteroid"
+            },
+            "t": "00:07"
+          },
+          {
+            "kind": "other",
+            "name": "NASA",
+            "address": "",
+            "city": "",
+            "details": {
+              "type": "space agency"
+            },
+            "t": "00:11"
+          }
+        ],
+        "type_fields": {
+          "points": [
+            "Spacewalk conducted outside the International Space Station",
+            "Test firing of Orion launch abort safety motor",
+            "New research findings regarding asteroid Bennu"
+          ]
+        },
+        "tags": [
+          "nasa",
+          "space",
+          "astronomy",
+          "orion",
+          "bennu",
+          "iss"
+        ],
+        "key_moments": [
+          {
+            "t": "00:01",
+            "why": "Astronaut conducting a spacewalk on the metallic exterior structure of the International Space Station"
+          },
+          {
+            "t": "00:04",
+            "why": "Orion safety launch abort motor firing bright orange exhaust flames on a ground test stand"
+          },
+          {
+            "t": "00:07",
+            "why": "Split-screen panel showing the spacewalk, Orion motor test, and rocky surface of asteroid Bennu"
+          },
+          {
+            "t": "00:11",
+            "why": "Title screen displaying TW@N This Week @NASA on diagonal red and blue background"
+          }
+        ],
+        "spoken_language": "en",
+        "analysis_version": 2
+      },
+      "duration": 12.0,
+      "transcript": "",
+      "frames": [
+        {
+          "start_s": 1.0,
+          "caption": "Space Station Spacewalk — Astronaut in an EVA spacesuit working on the exterior truss of the space station against dark space · Astronaut conducting a spacewalk on the metallic exterior structure of the International Space Station"
+        },
+        {
+          "start_s": 4.0,
+          "caption": "Orion Safety Motor Test — Rocket motor firing horizontal flame jets on a desert test stand · Orion safety launch abort motor firing bright orange exhaust flames on a ground test stand"
+        },
+        {
+          "start_s": 7.0,
+          "caption": "Asteroid Bennu Findings — High-contrast close-up view of dark, rocky, cratered asteroid terrain · Split-screen panel showing the spacewalk, Orion motor test, and rocky surface of asteroid Bennu"
+        },
+        {
+          "start_s": 11.0,
+          "caption": "This Week @NASA (TW@N) — Graphic title card showing TW@N text against a split red and blue background · Title screen displaying TW@N This Week @NASA on diagonal red and blue background"
+        }
+      ],
+      "source": {
+        "title": "A Spacewalk Outside The International Space Station on This Week @NASA – March 22, 2019",
+        "page": "https://images.nasa.gov/details/A%20Spacewalk%20Outside%20The%20International%20Space%20Station%20on%20This%20Week%20%40NASA%20%E2%80%93%20March%2022%2C%202019",
+        "url": "https://images-assets.nasa.gov/video/A%20Spacewalk%20Outside%20The%20International%20Space%20Station%20on%20This%20Week%20%40NASA%20%E2%80%93%20March%2022%2C%202019/A%20Spacewalk%20Outside%20The%20International%20Space%20Station%20on%20This%20Week%20%40NASA%20%E2%80%93%20March%2022%2C%202019~mobile.mp4",
+        "offset_s": 0,
+        "sha256": "173f092812d7b6b94c381d2fa2fc6bd922779780d75a42f98caed2d48ad700db"
+      }
+    },
+    {
+      "id": "v37",
+      "analysis": {
+        "title": "Solid Rocket Booster Static Fire Test",
+        "type": "knowledge",
+        "summary": "Footage of a horizontal static fire ground test of a large solid rocket motor at an open-air desert test facility. The test demonstrates the immense thrust, fire, and smoke cloud generated during rocket propulsion testing.",
+        "entries": [
+          {
+            "kind": "moment",
+            "name": "Horizontal Rocket Motor Static Fire",
+            "description": "A massive solid rocket motor horizontally mounted on a test stand firing at full thrust, blasting an intense jet of fire and dense smoke.",
+            "fields": {
+              "visual": "White cylindrical rocket booster anchored horizontally on a desert test stand blasting massive orange flames from its nozzle"
+            },
+            "t": "00:01",
+            "source": "video"
+          },
+          {
+            "kind": "moment",
+            "name": "Wide View of Static Test Blast",
+            "description": "Aerial view showing the full scale of the exhaust plume and billowing smoke clouds rolling across the hillside terrain.",
+            "fields": {
+              "visual": "Distant high-angle view of the desert test site enveloped in massive clouds of white and grey smoke from the horizontal exhaust plume"
+            },
+            "t": "00:06",
+            "source": "video"
+          }
+        ],
+        "key_points": [
+          {
+            "t": "00:01",
+            "text": "A large solid rocket booster is anchored horizontally on a ground stand to conduct static firing tests."
+          },
+          {
+            "t": "00:06",
+            "text": "The high-thrust exhaust creates a massive flame plume and enormous clouds of smoke and dust across the surrounding desert hillside."
+          }
+        ],
+        "entities": [
+          {
+            "kind": "other",
+            "name": "Solid Rocket Motor",
+            "address": "",
+            "city": "",
+            "details": {
+              "type": "Aerospace propulsion test"
+            },
+            "t": "00:01"
+          }
+        ],
+        "type_fields": {
+          "points": [
+            "Static fire tests allow aerospace engineers to verify rocket booster integrity, thrust profile, and internal pressure on the ground prior to flight.",
+            "Solid rocket boosters fire horizontally into prepared earthen deflectors and hillsides to safely absorb the extreme exhaust energy."
+          ]
+        },
+        "tags": [
+          "rocket",
+          "staticfire",
+          "aerospace",
+          "space",
+          "engineering"
+        ],
+        "key_moments": [
+          {
+            "t": "00:01",
+            "why": "Horizontal rocket motor test stand firing a massive jet of bright orange flame from its rear nozzle."
+          },
+          {
+            "t": "00:06",
+            "why": "Wide elevated view of the desert test site with a huge plume of fire and billowing smoke engulfing the hill."
+          }
+        ],
+        "spoken_language": null,
+        "analysis_version": 2
+      },
+      "duration": 12.0,
+      "transcript": "",
+      "frames": [
+        {
+          "start_s": 1.0,
+          "caption": "Horizontal Rocket Motor Static Fire — White cylindrical rocket booster anchored horizontally on a desert test stand blasting massive orange flames from its nozzle · Horizontal rocket motor test stand firing a massive jet of bright orange flame from its rear nozzle."
+        },
+        {
+          "start_s": 4.5,
+          "caption": ""
+        },
+        {
+          "start_s": 6.0,
+          "caption": "Wide View of Static Test Blast — Distant high-angle view of the desert test site enveloped in massive clouds of white and grey smoke from the horizontal exhaust plume · Wide elevated view of the desert test site with a huge plume of fire and billowing smoke engulfing the hill."
+        }
+      ],
+      "source": {
+        "title": "NASA Conducts Space Launch System Rocket Full-Scale Booster Test",
+        "page": "https://images.nasa.gov/details/NHQ_2020_0902_NASA%20CONDUCTS%20SPACE%20LAUNCH%20SYSTEM%20ROCKET%20FULL-SCALE%20BOOSTER%20TEST_FIX",
+        "url": "https://images-assets.nasa.gov/video/NHQ_2020_0902_NASA%20CONDUCTS%20SPACE%20LAUNCH%20SYSTEM%20ROCKET%20FULL-SCALE%20BOOSTER%20TEST_FIX/NHQ_2020_0902_NASA%20CONDUCTS%20SPACE%20LAUNCH%20SYSTEM%20ROCKET%20FULL-SCALE%20BOOSTER%20TEST_FIX~mobile.mp4",
+        "offset_s": 56,
+        "sha256": "caf3c5591ec10caf6bac56a0e9d4f849677da98bb7ed94b6c3b6f3080dc3dda5"
+      }
+    },
+    {
+      "id": "v38",
+      "analysis": {
+        "title": "Arctic Sea Ice Breakup North of Greenland",
+        "type": "knowledge",
+        "summary": "This video shares NASA satellite observations detailing uncharacteristic Arctic warming with above-freezing temperatures north of Greenland. A comparison between February 2017 and February 2018 satellite data illustrates normally thick winter sea ice fracturing and exposing open water.",
+        "entries": [
+          {
+            "kind": "knowledge",
+            "name": "Arctic winter sea ice fracture",
+            "description": "Satellite observations document unusually warm temperatures above freezing north of Greenland, causing thick winter sea ice to break apart and reveal open sea.",
+            "fields": {
+              "visual": "Satellite composite view of Greenland and Arctic sea ice with informative text overlay and NASA logo"
+            },
+            "t": "00:01",
+            "source": "video"
+          }
+        ],
+        "key_points": [
+          {
+            "t": "00:01",
+            "text": "Temperatures north of Greenland reached unusually warm, above-freezing levels for winter."
+          },
+          {
+            "t": "00:08",
+            "text": "Satellite data comparing February 26, 2017 and February 26, 2018 reveals sea ice breaking up and exposing open water where ice should be thick and strong."
+          }
+        ],
+        "entities": [
+          {
+            "kind": "place",
+            "name": "Greenland",
+            "address": "",
+            "city": "",
+            "details": {},
+            "t": "00:01"
+          },
+          {
+            "kind": "place",
+            "name": "Arctic",
+            "address": "",
+            "city": "",
+            "details": {},
+            "t": "00:01"
+          }
+        ],
+        "type_fields": {
+          "points": [
+            "Unusually high temperatures above freezing occurred in the region north of Greenland during winter.",
+            "Satellite imagery from February 26, 2018 captures sea ice breaking up and exposing open sea compared to February 26, 2017."
+          ]
+        },
+        "tags": [
+          "arctic",
+          "greenland",
+          "climate",
+          "sea ice",
+          "nasa",
+          "satellite imagery"
+        ],
+        "key_moments": [
+          {
+            "t": "00:01",
+            "why": "Globe view showing Greenland and polar ice cap with text noting above-freezing Arctic temperatures."
+          },
+          {
+            "t": "00:05",
+            "why": "Monochrome satellite composite dated Feb. 26, 2018 displaying fractured sea ice and exposed dark ocean water."
+          },
+          {
+            "t": "00:08",
+            "why": "Satellite view labeled Feb. 26, 2017 showing solid ice coverage alongside text explaining sea ice should be thick."
+          }
+        ],
+        "spoken_language": null,
+        "analysis_version": 2
+      },
+      "duration": 12.0,
+      "transcript": "",
+      "frames": [
+        {
+          "start_s": 1.0,
+          "caption": "Arctic winter sea ice fracture — Satellite composite view of Greenland and Arctic sea ice with informative text overlay and NASA logo · Globe view showing Greenland and polar ice cap with text noting above-freezing Arctic temperatures."
+        },
+        {
+          "start_s": 5.0,
+          "caption": "Monochrome satellite composite dated Feb. 26, 2018 displaying fractured sea ice and exposed dark ocean water."
+        },
+        {
+          "start_s": 8.0,
+          "caption": "Satellite view labeled Feb. 26, 2017 showing solid ice coverage alongside text explaining sea ice should be thick."
+        }
+      ],
+      "source": {
+        "title": "NASA Studies an Unusual Arctic Warming Event",
+        "page": "https://images.nasa.gov/details/GSFC_20180228_Arctic_m12879_Warming",
+        "url": "https://images-assets.nasa.gov/video/GSFC_20180228_Arctic_m12879_Warming/GSFC_20180228_Arctic_m12879_Warming~mobile.mp4",
+        "offset_s": 10,
+        "sha256": "c3f891650c9ec0e5078c31682cf2d55677a51bf118ea7ee4faf2f1318de27c7f"
+      }
+    },
+    {
+      "id": "v39",
+      "analysis": {
+        "title": "Helicopters Fly Past NASA Vehicle Assembly Building",
+        "type": "place",
+        "summary": "Two security helicopters fly in formation past the iconic NASA Vehicle Assembly Building at Kennedy Space Center in Florida. The video highlights the massive scale of the building's painted American flag and NASA logo relative to the aircraft.",
+        "entries": [
+          {
+            "kind": "place",
+            "name": "Vehicle Assembly Building (VAB)",
+            "description": "Massive NASA building featuring an enormous painted American flag and NASA insignia on its exterior.",
+            "fields": {
+              "visual": "Massive monolithic building painted with a large vertical American flag and blue NASA meatball logo"
+            },
+            "t": "00:03",
+            "source": "video"
+          },
+          {
+            "kind": "moment",
+            "name": "Helicopter Formation Flyover",
+            "description": "Two patrol helicopters flying in formation past the exterior wall of the VAB.",
+            "fields": {
+              "visual": "Two white helicopters flying side by side against the painted stars and stripes"
+            },
+            "t": "00:08",
+            "source": "video"
+          }
+        ],
+        "key_points": [
+          {
+            "t": "00:03",
+            "text": "Two helicopters conduct a flyover in front of NASA's Vehicle Assembly Building at Kennedy Space Center."
+          },
+          {
+            "t": "00:08",
+            "text": "The aircraft pass directly in front of the building's massive painted American flag."
+          }
+        ],
+        "entities": [
+          {
+            "kind": "place",
+            "name": "Vehicle Assembly Building",
+            "address": "Kennedy Space Center",
+            "city": "Merritt Island",
+            "details": {
+              "state": "Florida",
+              "operator": "NASA"
+            },
+            "t": "00:03"
+          }
+        ],
+        "type_fields": {
+          "name": "Vehicle Assembly Building",
+          "address": "Kennedy Space Center",
+          "city": "Merritt Island",
+          "country": "United States",
+          "price_level": "",
+          "what_to_order": [],
+          "hours_note": ""
+        },
+        "tags": [
+          "nasa",
+          "kennedy space center",
+          "vab",
+          "helicopters",
+          "aviation",
+          "florida"
+        ],
+        "key_moments": [
+          {
+            "t": "00:01",
+            "why": "Two white helicopters flying in formation across a cloudy sky."
+          },
+          {
+            "t": "00:04",
+            "why": "Helicopters approach the towering NASA Vehicle Assembly Building with its giant flag and logo."
+          },
+          {
+            "t": "00:09",
+            "why": "Close tracking view of both helicopters passing directly in front of the giant painted American flag."
+          }
+        ],
+        "spoken_language": null,
+        "analysis_version": 2
+      },
+      "duration": 12.0,
+      "transcript": "",
+      "frames": [
+        {
+          "start_s": 1.0,
+          "caption": "Two white helicopters flying in formation across a cloudy sky."
+        },
+        {
+          "start_s": 3.0,
+          "caption": "Vehicle Assembly Building (VAB) — Massive monolithic building painted with a large vertical American flag and blue NASA meatball logo"
+        },
+        {
+          "start_s": 4.0,
+          "caption": "Helicopters approach the towering NASA Vehicle Assembly Building with its giant flag and logo."
+        },
+        {
+          "start_s": 8.0,
+          "caption": "Helicopter Formation Flyover — Two white helicopters flying side by side against the painted stars and stripes"
+        },
+        {
+          "start_s": 9.0,
+          "caption": "Close tracking view of both helicopters passing directly in front of the giant painted American flag."
+        }
+      ],
+      "source": {
+        "title": "Helicopter Heritage Flight (Huey and H-135)",
+        "page": "https://images.nasa.gov/details/KSC-20201027-MH-GEB01_0001-Helicopter_Heritage_Flight-3261542",
+        "url": "https://images-assets.nasa.gov/video/KSC-20201027-MH-GEB01_0001-Helicopter_Heritage_Flight-3261542/KSC-20201027-MH-GEB01_0001-Helicopter_Heritage_Flight-3261542~mobile.mp4",
+        "offset_s": 14,
+        "sha256": "04749a394e6c713b615080e39679268ca8baac18b293bafd95f34b754bdb9e14"
+      }
+    }
+  ],
+  "questions": [
+    {
+      "id": "Q1",
+      "q": "stirring food in a pan",
+      "visual_only": true,
+      "video_id": "v04",
+      "start_s": 0,
+      "end_s": 7
+    },
+    {
+      "id": "Q2",
+      "q": "穿粉色衣服戴头巾做饭的人",
+      "visual_only": true,
+      "video_id": "v04",
+      "start_s": 0,
+      "end_s": 7
+    },
+    {
+      "id": "Q3",
+      "q": "white truck beside a sunny park",
+      "visual_only": true,
+      "video_id": "v21",
+      "start_s": 0,
+      "end_s": 3
+    },
+    {
+      "id": "Q4",
+      "q": "bus passing behind a green fence",
+      "visual_only": true,
+      "video_id": "v22",
+      "start_s": 0,
+      "end_s": 5
+    },
+    {
+      "id": "Q5",
+      "q": "a narrow paved footpath between trees",
+      "visual_only": true,
+      "video_id": "v23",
+      "start_s": 0,
+      "end_s": 11
+    },
+    {
+      "id": "Q6",
+      "q": "树后面黑白两辆车经过的镜头",
+      "visual_only": true,
+      "video_id": "v24",
+      "start_s": 5,
+      "end_s": 9
+    },
+    {
+      "id": "Q7",
+      "q": "How wide is the training pool? 102 feet",
+      "visual_only": false,
+      "video_id": "v32",
+      "start_s": 0,
+      "end_s": 6
+    },
+    {
+      "id": "Q8",
+      "q": "divers wearing yellow tanks underwater",
+      "visual_only": true,
+      "video_id": "v32",
+      "start_s": 6,
+      "end_s": 11
+    },
+    {
+      "id": "Q9",
+      "q": "black and white canopy suspended by cables",
+      "visual_only": true,
+      "video_id": "v33",
+      "start_s": 0,
+      "end_s": 11
+    },
+    {
+      "id": "Q10",
+      "q": "moon above Earth",
+      "visual_only": true,
+      "video_id": "v35",
+      "start_s": 0,
+      "end_s": 3
+    },
+    {
+      "id": "Q11",
+      "q": "huge white cylinder on blue transport equipment",
+      "visual_only": true,
+      "video_id": "v35",
+      "start_s": 5,
+      "end_s": 11
+    },
+    {
+      "id": "Q12",
+      "q": "Artemis logo",
+      "visual_only": false,
+      "video_id": "v35",
+      "start_s": 3,
+      "end_s": 6
+    },
+    {
+      "id": "Q13",
+      "q": "在空间站外太空行走",
+      "visual_only": false,
+      "video_id": "v36",
+      "start_s": 0,
+      "end_s": 5
+    },
+    {
+      "id": "Q14",
+      "q": "Orion motor test split screen",
+      "visual_only": false,
+      "video_id": "v36",
+      "start_s": 5,
+      "end_s": 10
+    },
+    {
+      "id": "Q15",
+      "q": "a horizontal rocket booster firing against a hillside",
+      "visual_only": true,
+      "video_id": "v37",
+      "start_s": 0,
+      "end_s": 6
+    },
+    {
+      "id": "Q16",
+      "q": "山谷里火焰冒出浓烟",
+      "visual_only": true,
+      "video_id": "v37",
+      "start_s": 5,
+      "end_s": 11
+    },
+    {
+      "id": "Q17",
+      "q": "What happened north of Greenland?",
+      "visual_only": false,
+      "video_id": "v38",
+      "start_s": 0,
+      "end_s": 4
+    },
+    {
+      "id": "Q18",
+      "q": "satellite images of sea ice breaking up",
+      "visual_only": false,
+      "video_id": "v38",
+      "start_s": 7,
+      "end_s": 11
+    },
+    {
+      "id": "Q19",
+      "q": "两架直升机在云层前飞行",
+      "visual_only": true,
+      "video_id": "v39",
+      "start_s": 0,
+      "end_s": 4
+    },
+    {
+      "id": "Q20",
+      "q": "helicopters in front of a large American flag",
+      "visual_only": true,
+      "video_id": "v39",
+      "start_s": 7,
+      "end_s": 11
+    }
+  ]
+}

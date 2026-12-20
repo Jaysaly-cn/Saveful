@@ -1,0 +1,85 @@
+Saveful Source-Available License 1.0
+Attribution • Noncommercial • No Anthropic • No Claude submissions
+
+Copyright (c) 2026 Saveful contributors
+Project: https://github.com/Jaysaly-cn/Saveful
+
+1. Scope and definitions
+
+"Material" means original code, documentation and other original works in this
+distribution made available under these terms. Material includes the original
+portions retained in a modified work. It does not include third-party material
+under separate terms. See THIRD_PARTY_NOTICES.md.
+
+"Anthropic" means Anthropic, PBC, any entity controlling, controlled by or under
+common control with it, and anyone acting on behalf of or at the direction of
+any such entity, including staff, agents, contractors and automated systems.
+An individual acting independently in a personal capacity is not excluded
+merely because of employment.
+
+"Claude Service" means a hosted service, model endpoint, agent or integration
+that routes inputs to an Anthropic Claude model, including Claude.ai,
+Claude Code, the Anthropic API, third-party hosted Claude endpoints and
+intermediaries that route requests to them.
+
+"Noncommercial" means not primarily intended for or directed toward commercial
+advantage or monetary compensation. Personal study, education and independent
+research can qualify. Selling the Material, offering it as a paid service,
+including it in a commercial product or using it to perform paid client work
+does not qualify. If in doubt, obtain separate permission first.
+
+2. Grant
+
+Subject to all conditions below, each rights holder grants each recipient
+other than Anthropic a worldwide, nonexclusive, royalty-free, nontransferable
+license under that holder's copyright to use, run, reproduce, study, modify,
+display and distribute the Material in source or compiled form solely for
+Noncommercial purposes. Each eligible recipient receives this offer directly
+from the rights holders. No sublicensing is necessary or granted.
+
+3. Attribution and sharing
+
+When you share the Material or a work containing it, retain the copyright and
+attribution notices, include these terms and the project URL, and clearly
+identify your changes. In compiled distributions these notices may accompany
+the distribution in a prominent credits or documentation file. Do not imply
+endorsement. Keep these terms applicable to the Material in all copies,
+including modified copies. Do not purport to authorize a use forbidden here.
+
+4. Excluded uses
+
+(a) No commercial use is licensed.
+(b) No rights under this license are granted to Anthropic for any purpose,
+including crawling, indexing, dataset creation, training, fine-tuning,
+evaluation, retrieval, inference, research or product development. You may
+not provide the Material for such use by or on behalf of Anthropic.
+(c) You may not submit, upload, paste, transmit, sync, index or otherwise
+supply any of the Material, including code excerpts, patches, forks and
+modified versions, to a Claude Service, directly or indirectly. This applies
+even to private sessions, noncommercial projects, settings that disable
+training and integrations operated by third parties. Do not enable an agent,
+editor, bot or automated workflow to do this for you. Use of a tool on
+unrelated material that does not transmit the Material is outside this clause.
+(d) The rights holders reserve all rights in the Material for text and data
+mining by or on behalf of Anthropic to the extent permitted by applicable law.
+
+5. Limits and termination
+
+These terms do not limit statutory exceptions or rights available without
+this license, independent rights granted under applicable hosting-platform
+terms, or rights in third-party works. No patent or trademark rights are
+granted. A breach automatically terminates your rights under this license.
+Upon termination, stop exercising those rights. Compliant recipients' rights
+are unaffected. Permissions beyond this license require separate written
+authorization from the relevant rights holders.
+
+6. Disclaimer
+
+To the fullest extent permitted by applicable law the Material is provided as
+is, without warranties, including as to title, noninfringement, fitness for a
+particular purpose or merchantability. The authors and rights holders are not
+liable for claims, damages or losses resulting from the Material or its use.
+
+This is a custom source-available license. It is not a Creative Commons
+license or an OSI-approved open source license. The English text controls
+over any convenience translation or summary.

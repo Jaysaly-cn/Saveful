@@ -1,0 +1,634 @@
+{
+  "cards": [
+    {
+      "id": "canal",
+      "duration": 60,
+      "analysis": {
+        "title": "苏州雨天散步",
+        "type": "travel",
+        "summary": "平江路到码头，沿途吃点心，顺便试拍。",
+        "key_points": [
+          {
+            "t": "00:06",
+            "text": "平江路的早餐店有桂花糖粥。"
+          },
+          {
+            "t": "00:25",
+            "text": "坐摇橹船要去东边码头排队。"
+          },
+          {
+            "t": "00:45",
+            "text": "把手机贴近水面拍倒影。"
+          }
+        ],
+        "entries": [
+          {
+            "kind": "place",
+            "name": "平江路",
+            "t": "00:06",
+            "fields": {
+              "city": "苏州"
+            }
+          },
+          {
+            "kind": "food",
+            "name": "桂花糖粥",
+            "t": "00:06",
+            "fields": {}
+          },
+          {
+            "kind": "tip",
+            "name": "低角度拍倒影",
+            "t": "00:45",
+            "fields": {}
+          }
+        ]
+      },
+      "transcript": "平江路的早餐店有桂花糖粥。 坐摇橹船要去东边码头排队。 把手机贴近水面拍倒影。",
+      "frames": [
+        {
+          "start_s": 8,
+          "caption": "白瓷碗旁放着木勺"
+        },
+        {
+          "start_s": 18,
+          "caption": "石桥上小孩撑着一把透明伞，伞面印满草莓。"
+        },
+        {
+          "start_s": 46,
+          "caption": "水面倒映两盏灯笼"
+        }
+      ]
+    },
+    {
+      "id": "harbor",
+      "duration": 60,
+      "analysis": {
+        "title": "Harbor on foot",
+        "type": "travel",
+        "summary": "A coastal walk with a ferry ride and a snack stop.",
+        "key_points": [
+          {
+            "t": "00:07",
+            "text": "The east pier sells ferry tickets."
+          },
+          {
+            "t": "00:26",
+            "text": "Take the last ferry to Gull Island at six."
+          },
+          {
+            "t": "00:44",
+            "text": "Try the smoked eel toast by the marina."
+          }
+        ],
+        "entries": [
+          {
+            "kind": "place",
+            "name": "Gull Island",
+            "t": "00:26",
+            "fields": {}
+          }
+        ]
+      },
+      "transcript": "The east pier sells ferry tickets. Take the last ferry to Gull Island at six. Try the smoked eel toast by the marina.",
+      "frames": [
+        {
+          "start_s": 12,
+          "caption": "A transparent umbrella leans against a railing."
+        },
+        {
+          "start_s": 34,
+          "caption": "A cyclist carries a yellow cello case onto the ferry."
+        }
+      ]
+    },
+    {
+      "id": "buds",
+      "duration": 60,
+      "analysis": {
+        "title": "Commuter earbuds",
+        "type": "review",
+        "summary": "A week with the Lark S on trains.",
+        "key_points": [
+          {
+            "t": "00:05",
+            "text": "Lark S costs $89."
+          },
+          {
+            "t": "00:21",
+            "text": "Noise cancellation cuts the train rumble but voices leak through."
+          },
+          {
+            "t": "00:47",
+            "text": "Battery life reached seven hours on a single charge."
+          }
+        ],
+        "entries": [
+          {
+            "kind": "product",
+            "name": "Lark S",
+            "t": "00:05",
+            "fields": {
+              "price": "$89"
+            }
+          }
+        ]
+      },
+      "transcript": "Lark S costs $89. Noise cancellation cuts the train rumble but voices leak through. Battery life reached seven hours on a single charge.",
+      "frames": [
+        {
+          "start_s": 6,
+          "caption": "Matte white case opens."
+        },
+        {
+          "start_s": 32,
+          "caption": "One earbud falls into a striped coffee mug."
+        }
+      ]
+    },
+    {
+      "id": "headset",
+      "duration": 60,
+      "analysis": {
+        "title": "Lark Studio 耳机体验",
+        "type": "review",
+        "summary": "头戴式耳机的通勤测试。",
+        "key_points": [
+          {
+            "t": "00:08",
+            "text": "Lark Studio 售价 899 元。"
+          },
+          {
+            "t": "00:24",
+            "text": "地铁里降噪效果不错。"
+          },
+          {
+            "t": "00:43",
+            "text": "戴眼镜时耳罩夹得太阳穴疼。"
+          }
+        ],
+        "entries": [
+          {
+            "kind": "product",
+            "name": "Lark Studio",
+            "t": "00:08",
+            "fields": {
+              "price": "899元"
+            }
+          }
+        ]
+      },
+      "transcript": "Lark Studio 售价 899 元。 地铁里降噪效果不错。 戴眼镜时耳罩夹得太阳穴疼。",
+      "frames": [
+        {
+          "start_s": 10,
+          "caption": "黑色耳罩挂在椅背上"
+        },
+        {
+          "start_s": 35,
+          "caption": "桌上摆着条纹咖啡杯和眼镜。"
+        }
+      ]
+    },
+    {
+      "id": "bread",
+      "duration": 60,
+      "analysis": {
+        "title": "Focaccia at home",
+        "type": "tutorial",
+        "summary": "A slow rise and a hot oven.",
+        "key_points": [
+          {
+            "t": "00:04",
+            "text": "Mix flour, water and yeast."
+          },
+          {
+            "t": "00:23",
+            "text": "Chill the dough overnight for a slow rise."
+          },
+          {
+            "t": "00:51",
+            "text": "Bake at 220 degrees for twenty minutes."
+          }
+        ],
+        "entries": []
+      },
+      "transcript": "Mix flour, water and yeast. Chill the dough overnight for a slow rise. Bake at 220 degrees for twenty minutes.",
+      "frames": [
+        {
+          "start_s": 14,
+          "caption": "Hands fold the wet dough."
+        },
+        {
+          "start_s": 39,
+          "caption": "Rosemary and tomato halves form a sunflower on the dough."
+        }
+      ]
+    },
+    {
+      "id": "coffee",
+      "duration": 60,
+      "analysis": {
+        "title": "冰手冲怎么做",
+        "type": "tutorial",
+        "summary": "示范用冰块快速降温。",
+        "key_points": [
+          {
+            "t": "00:07",
+            "text": "先用热水润湿滤纸。"
+          },
+          {
+            "t": "00:19",
+            "text": "分享壶里放一百克冰块。"
+          },
+          {
+            "t": "00:37",
+            "text": "闷蒸三十秒再分两次注水。"
+          }
+        ],
+        "entries": [
+          {
+            "kind": "tip",
+            "name": "闷蒸",
+            "t": "00:37",
+            "fields": {}
+          }
+        ]
+      },
+      "transcript": "先用热水润湿滤纸。 分享壶里放一百克冰块。 闷蒸三十秒再分两次注水。",
+      "frames": [
+        {
+          "start_s": 9,
+          "caption": "滤杯放在电子秤上"
+        },
+        {
+          "start_s": 40,
+          "caption": "细口壶沿圆圈注水"
+        }
+      ]
+    },
+    {
+      "id": "walks",
+      "duration": 60,
+      "analysis": {
+        "title": "三条城市夜跑路线",
+        "type": "ranking",
+        "summary": "按路灯和路况排名。",
+        "key_points": [
+          {
+            "t": "00:06",
+            "text": "第三名是河堤步道。"
+          },
+          {
+            "t": "00:22",
+            "text": "第二名是有饮水台的松林公园。"
+          },
+          {
+            "t": "00:42",
+            "text": "第一名是全程有照明的环湖绿道。"
+          }
+        ],
+        "entries": []
+      },
+      "transcript": "第三名是河堤步道。 第二名是有饮水台的松林公园。 第一名是全程有照明的环湖绿道。",
+      "frames": [
+        {
+          "start_s": 7,
+          "caption": "河堤边有骑车人"
+        },
+        {
+          "start_s": 33,
+          "caption": "跑者在路边给一只穿雨衣的柯基系鞋带。"
+        }
+      ]
+    },
+    {
+      "id": "games",
+      "duration": 60,
+      "analysis": {
+        "title": "Three games for a rainy evening",
+        "type": "ranking",
+        "summary": "Ranking short tabletop games.",
+        "key_points": [
+          {
+            "t": "00:05",
+            "text": "Third place goes to Harbor Race."
+          },
+          {
+            "t": "00:26",
+            "text": "Runner-up is Paper Kingdom, a two-player drafting game."
+          },
+          {
+            "t": "00:49",
+            "text": "First place goes to Lantern Trail for its cooperative puzzles."
+          }
+        ],
+        "entries": []
+      },
+      "transcript": "Third place goes to Harbor Race. Runner-up is Paper Kingdom, a two-player drafting game. First place goes to Lantern Trail for its cooperative puzzles.",
+      "frames": [
+        {
+          "start_s": 6,
+          "caption": "Miniature ferry beside a stack of cards."
+        },
+        {
+          "start_s": 28,
+          "caption": "Paper crowns on a wooden board."
+        }
+      ]
+    },
+    {
+      "id": "comedy",
+      "duration": 60,
+      "analysis": {
+        "title": "魔术师的周末",
+        "type": "entertainment",
+        "summary": "小剧场里的乌龙表演。",
+        "key_points": [
+          {
+            "t": "00:04",
+            "text": "主持人请观众抽一张牌。"
+          },
+          {
+            "t": "00:19",
+            "text": "魔术师说要把扑克牌变成鸽子。"
+          },
+          {
+            "t": "00:48",
+            "text": "助手承认把道具忘在出租车上。"
+          }
+        ],
+        "entries": []
+      },
+      "transcript": "主持人请观众抽一张牌。 魔术师说要把扑克牌变成鸽子。 助手承认把道具忘在出租车上。",
+      "frames": [
+        {
+          "start_s": 20,
+          "caption": "魔术师举起黑色礼帽。"
+        },
+        {
+          "start_s": 31,
+          "caption": "一只橘猫从礼帽里钻出来。"
+        }
+      ]
+    },
+    {
+      "id": "silent",
+      "duration": 60,
+      "analysis": {
+        "title": "午后定格动画",
+        "type": "other",
+        "summary": "无对白短片。",
+        "key_points": [],
+        "entries": []
+      },
+      "transcript": "",
+      "frames": [
+        {
+          "start_s": 5,
+          "caption": "橘猫蜷在窗台上。"
+        },
+        {
+          "start_s": 21,
+          "caption": "纸船在蓝色毛线织成的海面上航行。"
+        },
+        {
+          "start_s": 46,
+          "caption": "橘猫伸爪拍翻纸船。"
+        }
+      ]
+    },
+    {
+      "id": "repair",
+      "duration": 60,
+      "analysis": {
+        "title": "Roadside bike repair",
+        "type": "tutorial",
+        "summary": "Fix a puncture away from home.",
+        "key_points": [
+          {
+            "t": "00:06",
+            "text": "Remove the rear wheel."
+          },
+          {
+            "t": "00:24",
+            "text": "Submerge the inner tube and watch for bubbles to locate the leak."
+          },
+          {
+            "t": "00:45",
+            "text": "Check the tire for glass before fitting the patch."
+          }
+        ],
+        "entries": []
+      },
+      "transcript": "Remove the rear wheel. Submerge the inner tube and watch for bubbles to locate the leak. Check the tire for glass before fitting the patch.",
+      "frames": [
+        {
+          "start_s": 8,
+          "caption": "Bicycle upside down on grass."
+        },
+        {
+          "start_s": 25,
+          "caption": "Bubbles rising in a bucket."
+        }
+      ]
+    },
+    {
+      "id": "market",
+      "duration": 60,
+      "analysis": {
+        "title": "周末早市",
+        "type": "travel",
+        "summary": "逛花摊，买食材。",
+        "key_points": [
+          {
+            "t": "00:08",
+            "text": "向日葵十块钱一束。"
+          },
+          {
+            "t": "00:27",
+            "text": "草莓买两盒送一盒。"
+          },
+          {
+            "t": "00:49",
+            "text": "买了迷迭香准备回家烤面包。"
+          }
+        ],
+        "entries": []
+      },
+      "transcript": "向日葵十块钱一束。 草莓买两盒送一盒。 买了迷迭香准备回家烤面包。",
+      "frames": [
+        {
+          "start_s": 9,
+          "caption": "摊主用牛皮纸包花。"
+        },
+        {
+          "start_s": 28,
+          "caption": "石桥旁摆着成排的水果筐。"
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "q01",
+      "q": "哪段有小孩在桥上撑草莓图案的伞？",
+      "visual_only": true,
+      "video_id": "canal",
+      "start_s": 15,
+      "end_s": 21
+    },
+    {
+      "id": "q02",
+      "q": "When did someone board a boat with a yellow cello case?",
+      "visual_only": true,
+      "video_id": "harbor",
+      "start_s": 30,
+      "end_s": 37
+    },
+    {
+      "id": "q03",
+      "q": "Where did the earbud fall into a coffee mug?",
+      "visual_only": true,
+      "video_id": "buds",
+      "start_s": 29,
+      "end_s": 35
+    },
+    {
+      "id": "q04",
+      "q": "Show me the sunflower made from tomatoes on bread.",
+      "visual_only": true,
+      "video_id": "bread",
+      "start_s": 35,
+      "end_s": 43
+    },
+    {
+      "id": "q05",
+      "q": "穿雨衣的柯基被人系鞋带是在哪一段？",
+      "visual_only": true,
+      "video_id": "walks",
+      "start_s": 30,
+      "end_s": 36
+    },
+    {
+      "id": "q06",
+      "q": "那只从帽子里钻出来的橘猫在哪？",
+      "visual_only": true,
+      "video_id": "comedy",
+      "start_s": 28,
+      "end_s": 34
+    },
+    {
+      "id": "q07",
+      "q": "蓝色毛线做的海上漂着纸船的镜头在哪？",
+      "visual_only": true,
+      "video_id": "silent",
+      "start_s": 18,
+      "end_s": 25
+    },
+    {
+      "id": "q08",
+      "q": "猫把纸船拍翻是哪一幕？",
+      "visual_only": true,
+      "video_id": "silent",
+      "start_s": 43,
+      "end_s": 49
+    },
+    {
+      "id": "q09",
+      "q": "苏州哪里能吃到桂花糖粥？",
+      "visual_only": false,
+      "video_id": "canal",
+      "start_s": 3,
+      "end_s": 10
+    },
+    {
+      "id": "q10",
+      "q": "拍水面倒影时手机要放在哪里？",
+      "visual_only": false,
+      "video_id": "canal",
+      "start_s": 41,
+      "end_s": 49
+    },
+    {
+      "id": "q11",
+      "q": "What time is the last ferry to Gull Island?",
+      "visual_only": false,
+      "video_id": "harbor",
+      "start_s": 23,
+      "end_s": 29
+    },
+    {
+      "id": "q12",
+      "q": "How long did the Lark S battery last on one charge?",
+      "visual_only": false,
+      "video_id": "buds",
+      "start_s": 44,
+      "end_s": 50
+    },
+    {
+      "id": "q13",
+      "q": "哪款耳机戴眼镜会夹得太阳穴疼？",
+      "visual_only": false,
+      "video_id": "headset",
+      "start_s": 40,
+      "end_s": 47
+    },
+    {
+      "id": "q14",
+      "q": "When do I put the dough in the fridge overnight?",
+      "visual_only": false,
+      "video_id": "bread",
+      "start_s": 20,
+      "end_s": 26
+    },
+    {
+      "id": "q15",
+      "q": "做冰手冲要往分享壶放多少冰块？",
+      "visual_only": false,
+      "video_id": "coffee",
+      "start_s": 16,
+      "end_s": 22
+    },
+    {
+      "id": "q16",
+      "q": "手冲闷蒸多久才继续注水？",
+      "visual_only": false,
+      "video_id": "coffee",
+      "start_s": 34,
+      "end_s": 41
+    },
+    {
+      "id": "q17",
+      "q": "夜跑排名第二的公园有什么设施？",
+      "visual_only": false,
+      "video_id": "walks",
+      "start_s": 19,
+      "end_s": 25
+    },
+    {
+      "id": "q18",
+      "q": "Which two-player game was the runner-up?",
+      "visual_only": false,
+      "video_id": "games",
+      "start_s": 23,
+      "end_s": 30
+    },
+    {
+      "id": "q19",
+      "q": "How did they use bubbles to find a puncture?",
+      "visual_only": false,
+      "video_id": "repair",
+      "start_s": 21,
+      "end_s": 28
+    },
+    {
+      "id": "q20",
+      "q": "早市草莓有什么买赠优惠？",
+      "visual_only": false,
+      "video_id": "market",
+      "start_s": 24,
+      "end_s": 30
+    }
+  ]
+}
