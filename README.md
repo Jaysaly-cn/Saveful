@@ -1,26 +1,33 @@
 # Saveful
 
-**Find the moment you saved a video for.**
+[简体中文](README.zh-CN.md) · [Watch the demo](https://jaysaly-cn.github.io/Saveful/) · [Quick start](#quick-start) · [Model setup](docs/models.md) · [License](LICENSE)
 
-[简体中文](README.zh-CN.md) · [Quick start](#quick-start) · [Model setup](docs/models.md) · [License](LICENSE)
+**Find the moment you saved a video for.** Saveful is a local-first video library. Save a link or upload a video, then search inside it, ask a question or turn several saves into a shopping list or travel plan.
 
-You saved a recipe on Tuesday. By Saturday, you remember the peaches but not the creator, the title or the second drink. Search your library for *peach*, open the recipe, and check off what you have. The shopping list can include the other drink, too.
+[![Watch the 1:17 Saveful demo. A screenshot leads to the espresso quantity and the exact moment in the recipe.](docs/images/roadshow.jpg)](https://jaysaly-cn.github.io/Saveful/)
 
-Saveful is a local-first video library built with Expo, FastAPI and SQLite. It separates the original video from the individual things you want to use again.
+**[Watch all four stories](https://jaysaly-cn.github.io/Saveful/)** · 1 min 17 sec · Chinese on screen, English subtitles · [MP4](https://jaysaly-cn.github.io/Saveful/saveful.mp4)
 
-| Find a moment | Prep a recipe | Compare items | Take a walk |
+| Jump to a story | What Saveful does |
+| --- | --- |
+| [0:00 · Tulips for Mom](https://jaysaly-cn.github.io/Saveful/#flowers) | Keeps the bouquet, shop and note together. The lock screen reminder is a **concept**. The preview simulates reminders while the app is open. |
+| [0:20 · How much espresso?](https://jaysaly-cn.github.io/Saveful/#espresso) | Uses a screenshot to answer a question about a saved recipe. The answer points to **30 g at 0:08** in the tutorial. |
+| [0:38 · A phone for Dad](https://jaysaly-cn.github.io/Saveful/#phones) | Compares three phones across two reviews. Jump back to the part about the screen and battery. |
+| [0:58 · My first latte tulip](https://jaysaly-cn.github.io/Saveful/#latte) | With preference learning enabled, comparing two lattes brings an old latte art tutorial back into view. |
+
+## Try the public preview
+
+The film uses earlier builds and staged examples. [Run the local demo](#quick-start) to try these examples **without a model key**. For AI analysis of your own videos, [connect a compatible model](docs/models.md).
+
+| Find a moment | Shop for two drinks | Compare cameras | Walk West Lake |
 |:---:|:---:|:---:|:---:|
 | ![Illustrated offline walkthrough](docs/images/example.png) | ![Ingredients with two items checked off](docs/images/recipe.png) | ![Three cameras identified in one video](docs/images/compare.png) | ![Offline West Lake route](docs/images/map.png) |
 
-Screens captured from the Web build using the offline tutorial, fictional examples and the bundled Hangzhou map. [Map credits](THIRD_PARTY_NOTICES.md).
+Web screenshots from the built-in walkthrough, fictional examples and [bundled map](THIRD_PARTY_NOTICES.md).
 
-## What you can do
-
-- **Save and search.** Import a link, upload a file or bring in a list of links. A title-only save remains distinct from a video with searchable moments.
-- **Ask with context.** Ask about your library or a chosen source. Attach a photo, audio, link or video. Follow available references back to the relevant time.
-- **Compare subjects.** Select two to six items, including several from one video. Review combined mentions, differences between creators and sources for individual fields.
-- **Use a save.** Follow a guide, combine shopping lists, keep visual references or build a plan across videos. Trips can group stops by day, flag ambiguous places and try a shorter walk.
-- **Come back later.** Resume a guide or plan, save an entry, or opt into preference suggestions. Nearby reminders are a foreground simulation.
+- **Find a detail.** Import links in bulk or save one video at a time. Title-only saves are marked. Once a video is analyzed, search its contents or ask about it with text, a photo, audio or a link. Follow references to the source when available.
+- **Choose what to buy.** Compare two to six items, even from the same video. Check which creator supplied each detail, then save the parts you want to keep.
+- **Pick up where you left off.** Check off ingredients, resume a guide or make a plan across videos. For trips, group stops by day, confirm ambiguous locations and try a shorter walking route.
 
 ## Quick start
 
@@ -40,7 +47,7 @@ python -m scripts.demo
 python -m uvicorn app.main:app --host 127.0.0.1 --port 8000
 ```
 
-In another terminal, from the repository root:
+Start the Expo app in another terminal from the repository root.
 
 ```sh
 cd app
@@ -60,6 +67,8 @@ Open the local URL printed by Expo. Check [backend health](http://127.0.0.1:8000
 The demo command inserts fictional metadata once. It contains no playable originals. Mock mode uses fixtures, so it cannot evaluate real AI quality. For real inference, configure your own compatible endpoint using [the model guide](docs/models.md). Network access may still occur for links, remote covers and map services.
 
 ## Running and extending Saveful
+
+Saveful uses Expo, FastAPI and SQLite.
 
 | Directory | Responsibility |
 | --- | --- |
